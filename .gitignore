@@ -1,0 +1,10 @@
+# Never commit secrets or local environment variables to Git
+.env
+.env.local
+.env.*.local
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
+# Keep raw physical print-shop files local (not publicly served on the website)
+print-kit/

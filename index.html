@@ -1,0 +1,1656 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sagar Web Studio — Interactive Web Design, Development &amp; SEO | sagarwebstudio.in</title>
+  <meta
+    name="description"
+    content="Sagar Web Studio builds animated, fast, SEO-ready websites for Indian businesses and brands. Explore ezeevent.in live case study, interactive SEO lab, and business card."
+  />
+  <meta property="og:title" content="Sagar Web Studio — Interactive Web Design & SEO, India" />
+  <meta
+    property="og:description"
+    content="Standout animated websites engineered for Indian businesses — scroll experiences, Google SEO, and direct WhatsApp enquiries. Featured live work: ezeevent.in."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sagarwebstudio.in" />
+  <meta name="theme-color" content="#14110E" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Sagar Web Studio",
+    "url": "https://sagarwebstudio.in",
+    "description": "Custom website design, web development, e-commerce, and SEO services for Indian businesses.",
+    "areaServed": "India",
+    "priceRange": "₹6,999 - ₹19,999+",
+    "sameAs": [
+      "https://www.instagram.com/sagar_webstudio/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Cinematic Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <img src="logo.svg" alt="" class="preloader-logo" width="56" height="56" />
+      <div class="preloader-brand">Sagar <em>Web Studio</em></div>
+      <div class="preloader-sub">DESIGN · MOTION · SEO · INDIA</div>
+      <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+      <div class="preloader-count" id="preloaderCount">00%</div>
+    </div>
+  </div>
+
+  <!-- Smooth Page Transition Curtain -->
+  <div class="page-curtain" id="pageCurtain" aria-hidden="true"></div>
+
+  <!-- Interactive Fluid Cursor (Desktop) -->
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span>VIEW</span></div>
+
+  <!-- Top Scroll Progress Line -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Floating Side Section Navigator (Desktop) -->
+  <nav class="side-rail" id="sideRail" aria-label="Page sections">
+    <a href="#top" class="rail-dot is-active" data-label="Hero" data-section="top"></a>
+    <a href="#doors" class="rail-dot" data-label="The 4 Doors" data-section="doors"></a>
+    <a href="#work" class="rail-dot" data-label="Stacked Work" data-section="work"></a>
+    <a href="#experience" class="rail-dot" data-label="Studio Journey" data-section="experience"></a>
+    <a href="#compare" class="rail-dot" data-label="Before / After" data-section="compare"></a>
+    <a href="#seo" class="rail-dot" data-label="SEO Lab" data-section="seo"></a>
+    <a href="#pricing" class="rail-dot" data-label="Pricing & ₹" data-section="pricing"></a>
+    <a href="#contact" class="rail-dot" data-label="Contact" data-section="contact"></a>
+  </nav>
+
+  <!-- Subtle Film Texture -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Sagar Web Studio home">
+        <img src="logo.svg" alt="Sagar Web Studio logo" class="brand-logo" width="38" height="38" />
+        <span class="brand-stack">
+          <span class="brand-wordmark">Sagar <em>Web Studio</em></span>
+          <span class="brand-sub" data-bind="domain">sagarwebstudio.in</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html" class="is-current">Home</a>
+        <a href="#doors">Studio Doors</a>
+        <a href="work.html" data-page-link>Work</a>
+        <a href="seo.html" data-page-link>SEO Lab</a>
+        <a href="card.html" data-page-link>Business Card</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-switch-btn"
+          id="themeToggle"
+          aria-label="Switch between Warm Ivory and Obsidian Dark theme"
+          title="Switch Light / Dark Studio Theme"
+        >
+          <span class="ts-icon" aria-hidden="true">☾</span>
+          <span class="ts-label">Dark</span>
+        </button>
+        <a
+          href="#contact"
+          class="btn btn-dark btn-sm magnetic"
+          data-whatsapp-link
+          data-whatsapp-message="Namaste Sagar, I saw your animated portfolio on sagarwebstudio.in and want to build a standout website."
+        >
+          <span>Start a Project</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="index.html">Home</a>
+        <a href="#doors">Interactive 3D Studio Doors</a>
+        <a href="work.html" data-page-link>Full Work &amp; Case Studies</a>
+        <a href="seo.html" data-page-link>SEO &amp; Speed Lab</a>
+        <a href="card.html" data-page-link>Digital Business Card</a>
+        <a href="#pricing">Interactive ₹ Estimator</a>
+        <a href="#contact">Start Your Website</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================================
+         01. CINEMATIC HERO + LIVE AMBIENT PARTICLE CANVAS
+         ======================================================== -->
+    <section class="hero" data-track-section="top">
+      <canvas class="ambient-canvas" id="ambientCanvas" aria-hidden="true"></canvas>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="availability-pill reveal-hero" style="--d: 0.08s">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Taking New Projects • Interactive Web Studio, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-inner" style="--d: 0.14s">Hi, I’m Sagar.</span></span>
+            <span class="line-mask"><span class="line-inner" style="--d: 0.24s">We craft websites that are</span></span>
+            <span class="hero-role-wrap reveal-hero" style="--d: 0.36s">
+              <span class="hero-role-pill" id="heroRolePill" aria-live="polite">
+                <span class="role-pill-text" id="heroRoleText">Impossible to Ignore.</span>
+              </span>
+            </span>
+          </h1>
+
+          <p class="hero-lead reveal-hero" style="--d: 0.48s">
+            <strong>Sagar Web Studio</strong> designs and builds interactive, high-speed, SEO-ready
+            websites for Indian businesses — crafted to impress on first scroll, rank cleanly on
+            Google, and bring direct WhatsApp enquiries.
+          </p>
+
+          <div class="hero-cta reveal-hero" style="--d: 0.58s">
+            <a
+              href="#contact"
+              class="btn btn-dark btn-lg magnetic"
+              data-whatsapp-link
+              data-whatsapp-message="Namaste Sagar, I saw sagarwebstudio.in and want to build an interactive website for my business."
+            >
+              <span>Start a Project</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#doors" class="btn btn-ghost btn-lg">
+              <span>Explore Behind the Doors</span>
+              <span class="arrow" aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics reveal-hero" style="--d: 0.7s">
+            <div class="metric">
+              <strong><span data-count="2">2</span> Live</strong>
+              <span>Websites &amp; Studio Demos</span>
+            </div>
+            <div class="metric">
+              <strong><span data-count="98">98</span>/100</strong>
+              <span>SEO &amp; Speed Target</span>
+            </div>
+            <div class="metric">
+              <strong><span data-count="7">7</span> Days</strong>
+              <span>Focused Launch Sprint</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Tilting Interactive Stage with Auto-Scrolling Live Website Reel -->
+        <div class="hero-visual reveal-hero" style="--d: 0.34s" id="heroStage">
+          <div class="stage-card-3d" id="heroTilt">
+            <div class="float-chip chip-seo">
+              <span class="chip-dot green"></span>
+              <div>
+                <strong>Google &amp; Local SEO</strong>
+                <small>Built Into Every Page</small>
+              </div>
+            </div>
+
+            <div class="hero-browser" data-cursor="VIEW">
+              <div class="hero-browser-bar">
+                <div class="win-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="win-url">
+                  <span class="live-indicator"></span>
+                  ezeevent.in
+                </div>
+                <span class="win-badge">LIVE</span>
+              </div>
+
+              <div class="hero-browser-viewport">
+                <div class="auto-scroll-reel">
+                  <div class="mini-ee-nav">
+                    <strong>ezeevent<span>.in</span></strong>
+                    <div class="mini-ee-links">
+                      <span>Weddings</span>
+                      <span>Corporate</span>
+                      <span>Packages</span>
+                    </div>
+                    <span class="mini-ee-cta">Book Now</span>
+                  </div>
+                  <div class="mini-ee-hero">
+                    <span class="mini-ee-tag">LIVE CLIENT PLATFORM · INDIA</span>
+                    <h3>Memorable Events, Planned Smoothly From Start to Finish.</h3>
+                    <p>Verified wedding, corporate, and family celebration packages with instant WhatsApp booking.</p>
+                    <div class="mini-ee-btns">
+                      <span class="b1">Get Event Quote →</span>
+                      <span class="b2">Explore Packages</span>
+                    </div>
+                  </div>
+                  <div class="mini-ee-grid">
+                    <div class="mini-ee-box">
+                      <strong>Weddings</strong>
+                      <span>Stage &amp; Decor</span>
+                    </div>
+                    <div class="mini-ee-box">
+                      <strong>Corporate</strong>
+                      <span>Meets &amp; Launches</span>
+                    </div>
+                    <div class="mini-ee-box">
+                      <strong>Celebrations</strong>
+                      <span>Private Parties</span>
+                    </div>
+                  </div>
+                  <div class="mini-ee-strip">
+                    <span>✓ Mobile-First · Google SEO Ready</span>
+                    <b>ezeevent.in ↗</b>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-phone" aria-hidden="true">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <span class="phone-brand">ezeevent<span>.in</span></span>
+                <h4>Book Your Event in 1 Tap</h4>
+                <p>Built for Indian 4G/5G phones.</p>
+                <span class="phone-wa-btn">WhatsApp Quote</span>
+                <div class="phone-mini-row">
+                  <span>✓ Fast Load</span>
+                  <span>✓ SEO Live</span>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="float-chip chip-lead" data-open-case="ezeevent" data-cursor="OPEN">
+              <span class="chip-icon-wa" aria-hidden="true">↗</span>
+              <div>
+                <strong>Inspect Case Study</strong>
+                <small>See ezeevent.in Live</small>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dual Counter-Scrolling Kinetic Marquee Ribbons -->
+      <div class="dual-marquee" aria-hidden="true">
+        <div class="marquee-row">
+          <div class="marquee-track">
+            <span>Live Work: ezeevent.in</span><i>✦</i>
+            <span>AP Photography Demo</span><i>✦</i>
+            <span>Custom Animated Websites</span><i>✦</i>
+            <span>Google &amp; Local City SEO</span><i>✦</i>
+            <span>WhatsApp Lead Flows</span><i>✦</i>
+            <span>Built in India</span><i>✦</i>
+            <span>Live Work: ezeevent.in</span><i>✦</i>
+            <span>AP Photography Demo</span><i>✦</i>
+            <span>Custom Animated Websites</span><i>✦</i>
+            <span>Google &amp; Local City SEO</span><i>✦</i>
+            <span>WhatsApp Lead Flows</span><i>✦</i>
+            <span>Built in India</span><i>✦</i>
+          </div>
+        </div>
+        <div class="marquee-row row-dark">
+          <div class="marquee-track reverse">
+            <span>Fast on Indian 4G &amp; 5G</span><i>✦</i>
+            <span>Instagram Bio Link Ready</span><i>✦</i>
+            <span>UPI &amp; Razorpay Storefronts</span><i>✦</i>
+            <span>3D Interactive UI</span><i>✦</i>
+            <span>Honest ₹ Pricing</span><i>✦</i>
+            <span>Zero Bloated Templates</span><i>✦</i>
+            <span>Fast on Indian 4G &amp; 5G</span><i>✦</i>
+            <span>Instagram Bio Link Ready</span><i>✦</i>
+            <span>UPI &amp; Razorpay Storefronts</span><i>✦</i>
+            <span>3D Interactive UI</span><i>✦</i>
+            <span>Honest ₹ Pricing</span><i>✦</i>
+            <span>Zero Bloated Templates</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         02. INTERACTIVE 3D ARCHITECTURAL DOORS ("MAGIC HAPPENS BEHIND THE DOORS")
+         ======================================================== -->
+    <section class="doors-section" id="doors" data-track-section="doors">
+      <div class="doors-ambient-glow" aria-hidden="true"></div>
+      <div class="container doors-container">
+        <div class="doors-head reveal">
+          <span class="eyebrow eyebrow-gold">INTERACTIVE STUDIO PORTAL</span>
+          <h2>Magic happens <em class="italic-gold">behind the doors</em></h2>
+          <p>Hover any door to peek inside — click to walk through and explore the craft.</p>
+        </div>
+
+        <div class="doors-stage" id="doorsStage">
+          <!-- DOOR 01: WEB DESIGN & DEVELOPMENT -->
+          <div class="door-unit" data-door="web" tabindex="0" role="button" aria-label="Enter Web Design and Development door" data-cursor="ENTER">
+            <div class="door-spotlight" aria-hidden="true"></div>
+            <div class="door-arch">
+              <div class="door-interior">
+                <div class="door-interior-glow"></div>
+                <span class="door-enter-cue">STEP INSIDE →</span>
+              </div>
+              <div class="door-leaf door-sapphire">
+                <div class="door-plaque">
+                  <span>01</span>
+                  <strong>Web Design</strong>
+                </div>
+                <div class="door-panel-top"></div>
+                <div class="door-panel-bot"></div>
+                <span class="door-knob" aria-hidden="true"></span>
+                <span class="door-hover-pill">Click to enter</span>
+              </div>
+            </div>
+            <span class="door-floor-shadow" aria-hidden="true"></span>
+            <div class="door-caption">
+              <strong>Business Websites</strong>
+              <span>Custom UI &amp; Smooth Motion</span>
+            </div>
+          </div>
+
+          <!-- DOOR 02: LIVE CASE STUDIES -->
+          <div class="door-unit" data-door="work" tabindex="0" role="button" aria-label="Enter Live Case Studies door" data-cursor="ENTER">
+            <div class="door-spotlight" aria-hidden="true"></div>
+            <div class="door-arch">
+              <div class="door-interior">
+                <div class="door-interior-glow"></div>
+                <span class="door-enter-cue">STEP INSIDE →</span>
+              </div>
+              <div class="door-leaf door-burgundy">
+                <div class="door-plaque">
+                  <span>02</span>
+                  <strong>Live Work</strong>
+                </div>
+                <div class="door-panel-top"></div>
+                <div class="door-panel-bot"></div>
+                <span class="door-knob" aria-hidden="true"></span>
+                <span class="door-hover-pill">Click to enter</span>
+              </div>
+            </div>
+            <span class="door-floor-shadow" aria-hidden="true"></span>
+            <div class="door-caption">
+              <strong>Live Case Studies</strong>
+              <span>ezeevent.in &amp; AP Photo</span>
+            </div>
+          </div>
+
+          <!-- DOOR 03: GOOGLE & LOCAL SEO -->
+          <div class="door-unit" data-door="seo" tabindex="0" role="button" aria-label="Enter Google and Local SEO door" data-cursor="ENTER">
+            <div class="door-spotlight" aria-hidden="true"></div>
+            <div class="door-arch">
+              <div class="door-interior">
+                <div class="door-interior-glow"></div>
+                <span class="door-enter-cue">STEP INSIDE →</span>
+              </div>
+              <div class="door-leaf door-emerald">
+                <div class="door-plaque">
+                  <span>03</span>
+                  <strong>Google SEO</strong>
+                </div>
+                <div class="door-panel-top"></div>
+                <div class="door-panel-bot"></div>
+                <span class="door-knob" aria-hidden="true"></span>
+                <span class="door-hover-pill">Click to enter</span>
+              </div>
+            </div>
+            <span class="door-floor-shadow" aria-hidden="true"></span>
+            <div class="door-caption">
+              <strong>SEO &amp; Speed Lab</strong>
+              <span>City Search &amp; Core Vitals</span>
+            </div>
+          </div>
+
+          <!-- DOOR 04: E-COMMERCE & SIGNATURE SYSTEMS -->
+          <div class="door-unit" data-door="commerce" tabindex="0" role="button" aria-label="Enter E-Commerce and Signature Pro door" data-cursor="ENTER">
+            <div class="door-spotlight" aria-hidden="true"></div>
+            <div class="door-arch">
+              <div class="door-interior">
+                <div class="door-interior-glow"></div>
+                <span class="door-enter-cue">STEP INSIDE →</span>
+              </div>
+              <div class="door-leaf door-terracotta">
+                <div class="door-plaque">
+                  <span>04</span>
+                  <strong>Stores &amp; Pro</strong>
+                </div>
+                <div class="door-panel-top"></div>
+                <div class="door-panel-bot"></div>
+                <span class="door-knob" aria-hidden="true"></span>
+                <span class="door-hover-pill">Click to enter</span>
+              </div>
+            </div>
+            <span class="door-floor-shadow" aria-hidden="true"></span>
+            <div class="door-caption">
+              <strong>Stores &amp; Custom</strong>
+              <span>Razorpay, Booking &amp; Admin</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Hover Inspection Ribbon (Updates smoothly on door hover/focus) -->
+        <div class="door-peek-card" id="doorPeekCard" aria-live="polite">
+          <div class="peek-left">
+            <span class="peek-kicker" id="peekKicker">DOOR 02 · LIVE CASE STUDIES</span>
+            <h3 id="peekTitle">Real Indian websites you can inspect live right now</h3>
+            <p id="peekDesc">Walk through ezeevent.in, AP Photography, and our 500 GSM Obsidian-Burgundy Gold Foil digital identity.</p>
+          </div>
+          <ul class="peek-points" id="peekPoints">
+            <li>Live client platform: ezeevent.in</li>
+            <li>Live Cloudflare demo: AP Photography</li>
+            <li>Responsive desktop, tablet &amp; mobile engineering</li>
+            <li>Direct WhatsApp &amp; Razorpay conversion architecture</li>
+          </ul>
+          <button type="button" class="peek-enter-btn" id="peekEnterBtn" data-enter-door="work">
+            <span>Walk Through Door</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         03. STICKY 3D STACKED CLIENT SHOWCASE DECK
+         ======================================================== -->
+    <section class="section work-deck-section" id="work" data-track-section="work">
+      <div class="container">
+        <div class="head-flex reveal">
+          <div class="editorial-head dark-editorial-head">
+            <span class="eyebrow eyebrow-gold">FEATURED WORK · STACKED DECK</span>
+            <h2>Real projects, built to <em class="italic-gold">stand out</em></h2>
+            <p class="head-sub">
+              Scroll to stack through live Indian client work and studio builds. Click any card to
+              inspect the full interactive case study or visit the live site.
+            </p>
+          </div>
+          <a href="work.html" class="btn btn-outline-light" data-page-link>
+            <span>Open Full Work Page</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="stacked-deck" id="workStackedDeck">
+          <!-- STACK CARD 01: EZEEVENT.IN -->
+          <article class="deck-card deck-card-1" data-deck-card="0">
+            <div class="deck-card-inner">
+              <div class="deck-copy">
+                <div class="deck-badge-row">
+                  <span class="deck-pill live"><i class="live-indicator"></i> LIVE CLIENT · INDIA</span>
+                  <span class="deck-num">01 / 03</span>
+                </div>
+                <h3>EzeEvent</h3>
+                <p class="deck-sub">Complete Indian Event &amp; Wedding Booking Platform</p>
+                <p class="deck-desc">
+                  Built from scratch for fast mobile decisions — clear wedding, corporate, and
+                  celebration categories, clean Google SEO metadata, and 1-tap WhatsApp quote
+                  enquiries live at <strong>ezeevent.in</strong>.
+                </p>
+                <div class="deck-tags">
+                  <span>Custom Responsive UI</span>
+                  <span>Google SEO Structure</span>
+                  <span>1-Tap WhatsApp Booking</span>
+                  <span>Mobile-First Speed</span>
+                </div>
+                <div class="deck-actions">
+                  <button type="button" class="btn btn-ivory btn-sm" data-open-case="ezeevent" data-cursor="OPEN">
+                    <span>Read Case Study</span>
+                    <span class="arrow" aria-hidden="true">→</span>
+                  </button>
+                  <a href="https://ezeevent.in" target="_blank" rel="noopener noreferrer" class="deck-live-link" data-project-link>
+                    <span>Visit ezeevent.in</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <div
+                class="deck-visual device-canvas"
+                role="button"
+                tabindex="0"
+                data-open-case="ezeevent"
+                data-cursor="OPEN"
+                aria-label="Open EzeEvent case study"
+              >
+                <div class="canvas-arc" aria-hidden="true"></div>
+                <div class="tri-showcase">
+                  <div class="tri-phone parallax-layer" data-parallax="-14">
+                    <div class="tri-phone-top"></div>
+                    <div class="tri-phone-body">
+                      <span class="tp-logo">ezeevent<b>.in</b></span>
+                      <h5>Book Your Event Easily</h5>
+                      <p>Weddings, parties &amp; corporate setups across India.</p>
+                      <span class="tp-pill">WhatsApp Quote</span>
+                      <div class="tp-card">
+                        <strong>Wedding Decor</strong>
+                        <span>Custom Stage &amp; Lights</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="tri-monitor parallax-layer" data-parallax="-6">
+                    <div class="monitor-bezel">
+                      <div class="monitor-screen">
+                        <div class="ms-nav">
+                          <span>ezeevent<b>.in</b></span>
+                          <i>Weddings · Corporate · Contact</i>
+                        </div>
+                        <div class="ms-hero">
+                          <span class="ms-kicker">LIVE INDIAN EVENT PLATFORM</span>
+                          <h4>Plan Celebrations Without Stress</h4>
+                          <p>Complete event booking experience designed for speed, clarity, and instant WhatsApp enquiries.</p>
+                          <div class="ms-btns">
+                            <span class="ms-b1">Get Event Quote</span>
+                            <span class="ms-b2">Explore Services</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="monitor-stand" aria-hidden="true"><span></span></div>
+                  </div>
+                </div>
+                <div class="canvas-footer">
+                  <span class="capture-label"><span class="live-indicator"></span> EZEEVENT.IN · LIVE CAPTURE</span>
+                  <span class="canvas-open-hint">Inspect Live ↗</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STACK CARD 02: AP PHOTOGRAPHY -->
+          <article class="deck-card deck-card-2" data-deck-card="1">
+            <div class="deck-card-inner">
+              <div class="deck-copy">
+                <div class="deck-badge-row">
+                  <span class="deck-pill sage"><i class="live-indicator"></i> LIVE DEMO · CLOUDFLARE</span>
+                  <span class="deck-num">02 / 03</span>
+                </div>
+                <h3>AP Photography</h3>
+                <p class="deck-sub">Editorial Visual-First Photography Studio Portfolio</p>
+                <p class="deck-desc">
+                  Deployed live on Cloudflare Pages — crafted with refined editorial framing,
+                  fast-loading mobile photo galleries, shoot package breakdowns, and direct
+                  WhatsApp booking enquiries for Instagram visitors.
+                </p>
+                <div class="deck-tags">
+                  <span>Visual Gallery Grid</span>
+                  <span>Cloudflare Edge Speed</span>
+                  <span>Instagram Bio Ready</span>
+                  <span>Direct Shoot Enquiry</span>
+                </div>
+                <div class="deck-actions">
+                  <button type="button" class="btn btn-ivory btn-sm" data-open-case="ap-photography" data-cursor="OPEN">
+                    <span>Open Live Preview</span>
+                    <span class="arrow" aria-hidden="true">→</span>
+                  </button>
+                  <a href="https://b558ffbd.ap-photography.pages.dev/" target="_blank" rel="noopener noreferrer" class="deck-live-link">
+                    <span>Visit Live Demo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <div
+                class="deck-visual device-canvas theme-sage"
+                role="button"
+                tabindex="0"
+                data-open-case="ap-photography"
+                data-cursor="OPEN"
+                aria-label="Open AP Photography live demo"
+              >
+                <div class="canvas-arc" aria-hidden="true"></div>
+                <div class="tri-showcase">
+                  <div class="tri-phone parallax-layer" data-parallax="-12">
+                    <div class="tri-phone-top"></div>
+                    <div class="tri-phone-body">
+                      <span class="tp-logo">AP<b>Photo</b></span>
+                      <h5>Editorial Galleries</h5>
+                      <p>Portraits, events &amp; curated studio sessions.</p>
+                      <span class="tp-pill sage">Book a Shoot</span>
+                      <div class="tp-card"><strong>Fast Gallery</strong><span>Mobile Optimized</span></div>
+                    </div>
+                  </div>
+                  <div class="tri-monitor parallax-layer" data-parallax="-6">
+                    <div class="monitor-bezel">
+                      <div class="monitor-screen sage-screen">
+                        <div class="ms-nav"><span>AP<b>Photography</b></span><i>Portfolio · Packages · Contact</i></div>
+                        <div class="ms-hero">
+                          <span class="ms-kicker">LIVE PHOTOGRAPHY PORTFOLIO DEMO</span>
+                          <h4>Timeless Photography &amp; Studio Storytelling</h4>
+                          <p>Visual-first studio showcase with clean gallery navigation, shoot packages, and fast mobile loading.</p>
+                          <div class="ms-btns"><span class="ms-b1 sage-btn">View Galleries</span><span class="ms-b2">Book Shoot</span></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="monitor-stand" aria-hidden="true"><span></span></div>
+                  </div>
+                </div>
+                <div class="canvas-footer">
+                  <span class="capture-label"><span class="live-indicator"></span> AP-PHOTOGRAPHY.PAGES.DEV</span>
+                  <span class="canvas-open-hint">Inspect Live ↗</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STACK CARD 03: SAGAR WEB STUDIO BRAND & 500 GSM CARD -->
+          <article class="deck-card deck-card-3" data-deck-card="2">
+            <div class="deck-card-inner">
+              <div class="deck-copy">
+                <div class="deck-badge-row">
+                  <span class="deck-pill gold">✦ BRAND &amp; PRINT CRAFT</span>
+                  <span class="deck-num">03 / 03</span>
+                </div>
+                <h3>500 GSM Foil Identity</h3>
+                <p class="deck-sub">Interactive 3D Digital Card + Both-Side Gold Foil Print Kit</p>
+                <p class="deck-desc">
+                  Beyond websites, we design matching digital &amp; print brand touchpoints — like
+                  our own Obsidian-Burgundy Velvet 3D interactive business card with a clean
+                  scannable QR code and 1-tap vCard contact save.
+                </p>
+                <div class="deck-tags">
+                  <span>3D Interactive Flip</span>
+                  <span>Scannable Portfolio QR</span>
+                  <span>1-Tap vCard Save</span>
+                  <span>600 DPI Print Ready</span>
+                </div>
+                <div class="deck-actions">
+                  <a href="card.html" class="btn btn-ivory btn-sm" data-page-link data-cursor="FLIP">
+                    <span>Flip Interactive Card</span>
+                    <span class="arrow" aria-hidden="true">→</span>
+                  </a>
+                  <a href="#pricing" class="deck-live-link">
+                    <span>Add to Your Plan (₹999)</span>
+                    <span aria-hidden="true">↓</span>
+                  </a>
+                </div>
+              </div>
+
+              <a href="card.html" class="deck-card-foil-preview" data-page-link data-cursor="FLIP" aria-label="Flip Sagar Web Studio Gold Foil Business Card">
+                <div class="dcf-card">
+                  <svg class="mec-crest" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 64" width="54" height="40" fill="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="goldFoilDeck" x1="8" y1="6" x2="76" y2="58" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#FCEBB6"/>
+                        <stop offset="30%" stop-color="#D7A449"/>
+                        <stop offset="55%" stop-color="#FFF3C8"/>
+                        <stop offset="80%" stop-color="#B8822D"/>
+                        <stop offset="100%" stop-color="#EAC678"/>
+                      </linearGradient>
+                    </defs>
+                    <rect x="19" y="5" width="46" height="46" rx="12" stroke="url(#goldFoilDeck)" stroke-width="1.65"/>
+                    <path d="M49 17.5C47.4 15.1 44.3 13.7 40.6 13.7C35.2 13.7 31.4 16.5 31.4 20.6C31.4 24.7 34.4 26.6 40.1 27.6C45.1 28.5 47.2 29.7 47.2 32.2C47.2 34.8 44.6 36.5 40.7 36.5C37.1 36.5 34.6 35 33.4 32.6" stroke="url(#goldFoilDeck)" stroke-width="3.7" stroke-linecap="round"/>
+                    <path d="M31.5 43.2H45.5" stroke="url(#goldFoilDeck)" stroke-width="2.2" stroke-linecap="round"/>
+                    <circle cx="51.6" cy="43.2" r="2.2" fill="url(#goldFoilDeck)"/>
+                  </svg>
+                  <strong>SAGAR WEB STUDIO</strong>
+                  <div class="mec-ornament" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+                  <p>WEB DESIGN · DEVELOPMENT · SEO</p>
+                  <span class="mec-tag">Custom websites crafted for Indian businesses.</span>
+                  <div class="dcf-foot">
+                    <span>Featured Work : ezeevent.in</span>
+                    <b>sagarwebstudio.in</b>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         04. STICKY SCROLL-SCRUBBED TIMELINE ("FROM IDEA TO LIVE LAUNCH")
+         ======================================================== -->
+    <section class="sticky-story-section" id="experience" data-track-section="experience">
+      <div class="container sticky-story-grid">
+        <!-- Left Sticky Giant Kinetic Counter + Live Visual Stage -->
+        <div class="sticky-visual-col">
+          <span class="eyebrow eyebrow-gold">HOW EVERY SITE COMES ALIVE</span>
+          <h2 class="timeline-sticky-heading">Built with craft, <em class="italic-gold">step by step.</em></h2>
+
+          <div class="kinetic-counter-wrap">
+            <div class="kinetic-big-num" id="storyBigNum">01</div>
+            <div class="kinetic-meta">
+              <strong id="storyPhaseTitle">Motion &amp; First Impression</strong>
+              <span id="storyPhaseTime">DAYS 01–02 · DESIGN &amp; ARCHITECTURE</span>
+            </div>
+          </div>
+
+          <div class="story-counter">
+            <span>STUDIO PHASE</span>
+            <span>·</span>
+            <strong id="storyIndexLabel">01 / 04</strong>
+          </div>
+
+          <div class="story-progress-pills" id="storyPills" aria-hidden="true">
+            <span class="is-active"></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="story-stage-frame">
+            <!-- View 1: Motion & Layers -->
+            <div class="story-view is-active" data-story-view="0">
+              <span class="sv-badge">01 · INTERACTIVE MOTION</span>
+              <div class="sv-visual">
+                <div class="anim-layers-demo">
+                  <div class="al-card al-1"></div>
+                  <div class="al-card al-2"></div>
+                  <div class="al-card al-3">
+                    <span>3D DEPTH &amp; SCROLL MOTION</span>
+                    <strong>Not flat static pages.</strong>
+                    <span>Every scroll feels alive &amp; intentional.</span>
+                  </div>
+                </div>
+              </div>
+              <div class="sv-foot">
+                Smooth GPU-accelerated reveals, scroll parallax, and 3D depth that make your brand look top-tier immediately.
+              </div>
+            </div>
+
+            <!-- View 2: Google & Local SEO -->
+            <div class="story-view" data-story-view="1">
+              <span class="sv-badge">02 · GOOGLE &amp; LOCAL CITY SEO</span>
+              <div class="sv-visual">
+                <div class="seo-bars-demo">
+                  <div class="sbar-row">
+                    <div class="sbar-top"><span>Google Technical &amp; Schema SEO</span><strong>99%</strong></div>
+                    <div class="sbar-track"><div class="sbar-fill" style="--w: 99%"></div></div>
+                  </div>
+                  <div class="sbar-row">
+                    <div class="sbar-top"><span>Local City &amp; "Near Me" Signals</span><strong>96%</strong></div>
+                    <div class="sbar-track"><div class="sbar-fill" style="--w: 96%"></div></div>
+                  </div>
+                  <div class="sbar-row">
+                    <div class="sbar-top"><span>Google Business Profile Match</span><strong>100%</strong></div>
+                    <div class="sbar-track"><div class="sbar-fill" style="--w: 100%"></div></div>
+                  </div>
+                </div>
+              </div>
+              <div class="sv-foot">
+                Structured headings, city keywords, XML sitemaps, and Google Search Console setup included from day one.
+              </div>
+            </div>
+
+            <!-- View 3: Mobile Speed Gauges -->
+            <div class="story-view" data-story-view="2">
+              <span class="sv-badge">03 · SUB-SECOND 4G / 5G SPEED</span>
+              <div class="sv-visual">
+                <div class="gauges-row">
+                  <div class="gauge">
+                    <div class="gauge-ring" style="--pct: 99"><div class="gauge-inner">99</div></div>
+                    <span>Performance</span>
+                  </div>
+                  <div class="gauge">
+                    <div class="gauge-ring" style="--pct: 100"><div class="gauge-inner">100</div></div>
+                    <span>Google SEO</span>
+                  </div>
+                  <div class="gauge">
+                    <div class="gauge-ring" style="--pct: 98"><div class="gauge-inner">98</div></div>
+                    <span>Mobile UX</span>
+                  </div>
+                </div>
+              </div>
+              <div class="sv-foot">
+                Hand-coded speed with zero heavy page-builder bloat — opens fast inside Instagram's in-app browser.
+              </div>
+            </div>
+
+            <!-- View 4: WhatsApp Enquiries -->
+            <div class="story-view" data-story-view="3">
+              <span class="sv-badge">04 · DIRECT WHATSAPP ENQUIRIES</span>
+              <div class="sv-visual">
+                <div class="wa-demo-card">
+                  <div class="wa-demo-top">
+                    <span class="live-indicator"></span>
+                    <span>NEW WEBSITE ENQUIRY · JUST NOW</span>
+                  </div>
+                  <div class="wa-bubble">
+                    “Namaste! I checked your website and packages. Can we book a quick call for next month’s event?”
+                  </div>
+                  <div class="wa-meta">Pre-filled lead details · 1-Tap from Mobile · Zero form drop-off</div>
+                </div>
+              </div>
+              <div class="sv-foot">
+                Designed around how Indian customers actually buy — clear proof, honest ₹ clarity, and instant WhatsApp reach.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Scrolling Timeline Cards -->
+        <div class="story-steps-col">
+          <article class="story-step is-active" data-story-step="0" data-phase-title="Motion &amp; First Impression" data-phase-time="PHASE 01 · DESIGN &amp; STORYTELLING">
+            <span class="story-step-num">01</span>
+            <h3>First Impression That Commands Respect</h3>
+            <p>
+              Visitors judge your business within 3 seconds. Custom editorial typography, layered
+              scroll parallax, and smooth interactive previews instantly separate you from cheap
+              look-alike competitors.
+            </p>
+          </article>
+
+          <article class="story-step" data-story-step="1" data-phase-title="Google &amp; Local SEO" data-phase-time="PHASE 02 · SEARCH ARCHITECTURE">
+            <span class="story-step-num">02</span>
+            <h3>Engineered for Google Search &amp; City Rankings</h3>
+            <p>
+              Beauty alone doesn’t bring traffic. Every page is wired with clean semantic headings,
+              Indian local city SEO structure, schema markup, and Google Search Console indexing.
+            </p>
+          </article>
+
+          <article class="story-step" data-story-step="2" data-phase-title="4G / 5G Mobile Speed" data-phase-time="PHASE 03 · HAND-CODED PERFORMANCE">
+            <span class="story-step-num">03</span>
+            <h3>Butter-Smooth Speed on Every Indian Phone</h3>
+            <p>
+              Over 80% of Indian customers open your link from Instagram or WhatsApp on mobile data.
+              Clean custom code keeps animations fluid and page loads instant on 4G and 5G.
+            </p>
+          </article>
+
+          <article class="story-step" data-story-step="3" data-phase-title="WhatsApp &amp; Conversion" data-phase-time="PHASE 04 · LAUNCH &amp; 30-DAY SUPPORT">
+            <span class="story-step-num">04</span>
+            <h3>Built to Convert Visitors Into WhatsApp Leads</h3>
+            <p>
+              No dead ends or confusing menus. Smart service breakdowns, interactive estimators,
+              and thumb-friendly WhatsApp buttons turn casual profile clicks into real paying clients.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         04. INTERACTIVE DRAGGABLE BEFORE / AFTER COMPARISON
+         ======================================================== -->
+    <section class="section compare-section" id="compare" data-track-section="compare">
+      <div class="container">
+        <div class="editorial-head reveal">
+          <span class="eyebrow">SEE THE DIFFERENCE LIVE</span>
+          <h2>Ordinary template vs. <em class="italic-accent">Sagar Web Studio</em></h2>
+          <p class="head-sub">
+            Drag the handle left and right to see why upgrading from a plain static site transforms
+            how Indian customers trust your brand.
+          </p>
+        </div>
+
+        <div class="compare-shell reveal" id="compareShell" style="--pos: 48%" data-cursor="DRAG">
+          <!-- RIGHT / AFTER LAYER (Sagar Web Studio Build) -->
+          <div class="compare-layer compare-after">
+            <span class="compare-tag">✦ AFTER · SAGAR WEB STUDIO CUSTOM ANIMATED + SEO BUILD</span>
+            <div class="compare-body">
+              <div>
+                <h3>Interactive, Memorable &amp; <em class="italic-copper">Built to Convert.</em></h3>
+                <p>
+                  Custom motion, editorial typography, live interactive previews, Google &amp; Local
+                  SEO structure, and instant 1-tap WhatsApp leads.
+                </p>
+              </div>
+              <ul class="compare-list">
+                <li>✓ Smooth scroll storytelling &amp; 3D depth on phone and laptop</li>
+                <li>✓ Built-in Google Search, Schema &amp; Local City SEO</li>
+                <li>✓ Opens fast on Indian 4G/5G and Instagram in-app browser</li>
+                <li>✓ Direct WhatsApp booking with pre-filled client details</li>
+              </ul>
+            </div>
+            <div style="font-size: 0.78rem; color: rgba(255,255,255,0.58);">
+              Result: Visitors stay longer, trust your brand instantly, and message you directly.
+            </div>
+          </div>
+
+          <!-- LEFT / BEFORE LAYER (Ordinary Plain Site) -->
+          <div class="compare-layer compare-before">
+            <span class="compare-tag">BEFORE · PLAIN GENERIC TEMPLATE</span>
+            <div class="compare-body">
+              <div>
+                <h3>Generic Boring Website</h3>
+                <p>
+                  Looks identical to 500 other free templates. Slow loading, zero animations,
+                  confusing mobile layout, and invisible on Google Search.
+                </p>
+              </div>
+              <ul class="compare-list">
+                <li>✕ Flat static boxes with zero visual personality</li>
+                <li>✕ Missing SEO titles, schema, and Google Maps alignment</li>
+                <li>✕ Heavy slow plugins that lag on mobile data</li>
+                <li>✕ Visitors tap back to Instagram without messaging you</li>
+              </ul>
+            </div>
+            <div style="font-size: 0.78rem; color: #6b7280;">
+              Result: Lost enquiries even when your actual service is great.
+            </div>
+          </div>
+
+          <!-- Draggable Divider & Full 0-100% Range Input -->
+          <div class="compare-divider" aria-hidden="true">
+            <div class="compare-knob">⇄</div>
+          </div>
+          <input
+            type="range"
+            min="0"
+            max="100"
+            step="0.1"
+            value="48"
+            class="compare-range"
+            id="compareRange"
+            aria-label="Drag to compare ordinary template and SAGAR WEB STUDIO custom build"
+          />
+        </div>
+        <div class="compare-controls">
+          <button type="button" class="compare-pill" data-compare-jump="0">Full After (Sagar Web Studio)</button>
+          <button type="button" class="compare-pill is-active" data-compare-jump="50">50 / 50 Split</button>
+          <button type="button" class="compare-pill" data-compare-jump="100">Full Before (Plain)</button>
+        </div>
+        <p class="compare-hint">← Slide smoothly all the way left or right, or tap a view above →</p>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         05. DARK LUXURY SEO & LIVE GOOGLE PREVIEW SIMULATOR
+         ======================================================== -->
+    <section class="seo-section" id="seo" data-track-section="seo">
+      <div class="seo-glow-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="head-flex reveal">
+          <div class="seo-head">
+            <span class="eyebrow eyebrow-violet">SEO &amp; WEB GROWTH PLAYBOOK</span>
+            <h2>How I Handle <em class="italic-violet">SEO &amp; Web Design</em></h2>
+            <p>
+              Try typing your business type and Indian city below to preview how I structure your
+              website to appear cleanly on Google Search.
+            </p>
+          </div>
+          <a href="seo.html" class="btn btn-outline-light" data-page-link>
+            <span>Open Full SEO Lab</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <!-- Interactive Live Google Search Result Preview -->
+        <div class="serp-sim reveal">
+          <div class="serp-controls">
+            <h3>Live Google Search Preview</h3>
+            <p>Type your business &amp; city — watch how your SEO-structured website looks to Indian searchers:</p>
+            <div class="serp-inputs">
+              <input type="text" id="serpBiz" value="Wedding Event Planner" placeholder="Your Business (e.g. Dental Clinic)" aria-label="Business type" />
+              <input type="text" id="serpCity" value="Jaipur" placeholder="Your City (e.g. Pune, Delhi)" aria-label="Indian city" />
+            </div>
+          </div>
+
+          <div class="serp-preview-card" aria-live="polite">
+            <div class="serp-searchbar">
+              <span id="serpQueryText">best wedding event planner in jaipur</span>
+              <span>🔍</span>
+            </div>
+            <div class="serp-site-row">
+              <span class="serp-favicon">S</span>
+              <span class="serp-url" id="serpUrlText">https://yourbrand.in › jaipur-services</span>
+            </div>
+            <strong class="serp-title" id="serpTitleText">
+              Best Wedding Event Planner in Jaipur | Instant WhatsApp Quote
+            </strong>
+            <p class="serp-desc" id="serpDescText">
+              Trusted wedding event planner serving Jaipur &amp; nearby areas. Explore verified packages,
+              transparent ₹ pricing, real work gallery, and book directly on WhatsApp.
+            </p>
+            <div class="serp-sitelinks">
+              <span>Packages &amp; Pricing →</span>
+              <span>Live Work Gallery →</span>
+              <span>WhatsApp Quote →</span>
+              <span>Google Maps Location →</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="seo-cards-grid">
+          <article class="seo-card reveal" data-open-guide="google-seo" data-cursor="READ" tabindex="0" role="button">
+            <div class="seo-card-spotlight" aria-hidden="true"></div>
+            <div class="seo-monogram" aria-hidden="true">SEO</div>
+            <span class="seo-kicker">GOOGLE &amp; AI SEARCH</span>
+            <h3>How I Structure Your Site to Rank on Google &amp; AI Search</h3>
+            <p>Clean semantic headings, JSON-LD business schema, XML sitemap, and search-ready service copy.</p>
+            <span class="seo-read">Read breakdown →</span>
+          </article>
+
+          <article class="seo-card reveal" data-open-guide="local-seo" data-cursor="READ" tabindex="0" role="button">
+            <div class="seo-card-spotlight" aria-hidden="true"></div>
+            <div class="seo-monogram" aria-hidden="true">LOC</div>
+            <span class="seo-kicker">LOCAL INDIA SEO</span>
+            <h3>Local City SEO: Winning Google Maps &amp; "Near Me" Searches</h3>
+            <p>Matching your website with your Google Business Profile, Indian city keywords, and click-to-call trust.</p>
+            <span class="seo-read">Read breakdown →</span>
+          </article>
+
+          <article class="seo-card reveal" data-open-guide="conversion-ux" data-cursor="READ" tabindex="0" role="button">
+            <div class="seo-card-spotlight" aria-hidden="true"></div>
+            <div class="seo-monogram" aria-hidden="true">UX</div>
+            <span class="seo-kicker">CONVERSION DESIGN</span>
+            <h3>Why Pretty Websites Still Lose Enquiries — And My 5-Part Fix</h3>
+            <p>Clear above-the-fold offer, interactive proof, ₹ clarity, and thumb-zone WhatsApp actions.</p>
+            <span class="seo-read">Read breakdown →</span>
+          </article>
+
+          <article class="seo-card reveal" data-open-guide="mobile-speed" data-cursor="READ" tabindex="0" role="button">
+            <div class="seo-card-spotlight" aria-hidden="true"></div>
+            <div class="seo-monogram" aria-hidden="true">⚡</div>
+            <span class="seo-kicker">4G / 5G SPEED</span>
+            <h3>Sub-Second Mobile Loading Without Heavy Bloated Templates</h3>
+            <p>Clean custom code and GPU-smooth animations that open fast on regular Indian mobile networks.</p>
+            <span class="seo-read">Read breakdown →</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         06. WEBSITE IN A WEEK DARK EDITORIAL BAND
+         ======================================================== -->
+    <section class="week-band" id="week-sprint">
+      <div class="week-arc" aria-hidden="true"></div>
+      <div class="container week-grid">
+        <div class="week-title-col reveal">
+          <h2>
+            Website<br />
+            in a <em class="italic-copper">Week</em>
+          </h2>
+        </div>
+        <div class="week-copy-col reveal">
+          <p class="week-lead">
+            A focused design, animation, and SEO sprint for Indian business owners who want to go
+            live fast: one dedicated week, one clear scope, one standout website.
+          </p>
+          <div class="week-specs">
+            <span>ONE FOCUSED WEEK</span><i>|</i>
+            <span>DESIGN + SEO INCLUDED</span><i>|</i>
+            <span>FROM ₹11,999</span>
+          </div>
+          <a
+            href="#contact"
+            class="btn btn-ivory btn-lg magnetic"
+            data-whatsapp-link
+            data-whatsapp-message="Namaste Sagar Web Studio, I want to book the Website in a Week sprint (from ₹11,999) from sagarwebstudio.in."
+          >
+            <span>START YOUR WEBSITE</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         07. INTERACTIVE ₹ WEBSITE COST CALCULATOR & PACKAGES
+         ======================================================== -->
+    <section class="section pricing-section" id="pricing" data-track-section="pricing">
+      <div class="container">
+        <div class="editorial-head reveal">
+          <span class="eyebrow">SAGAR WEB STUDIO · TRANSPARENT ₹ PRICING</span>
+          <h2>Build your exact scope, <em class="italic-accent">see transparent ₹ cost</em></h2>
+          <p class="head-sub">
+            Select a website package and optional add-ons below for an instant estimate in Indian
+            Rupees — designed for Indian businesses, restaurants, cafes, photographers, event
+            companies, startups and growing brands.
+          </p>
+        </div>
+
+        <!-- Interactive Website Cost Calculator -->
+        <div class="estimator-box reveal" id="estimatorBox">
+          <div>
+            <div class="est-group">
+              <span class="est-label">1. Choose Website Package</span>
+              <div class="est-options" id="estBaseOptions">
+                <button
+                  type="button"
+                  class="est-chip"
+                  data-base-id="starter"
+                  data-base-price="6999"
+                  data-base-days="3–5 working days"
+                  data-base-name="Starter · 1-Page Portfolio / Landing Website"
+                  data-includes=""
+                >
+                  Starter · 1-Page (₹6,999)
+                </button>
+                <button
+                  type="button"
+                  class="est-chip"
+                  data-base-id="business"
+                  data-base-price="11999"
+                  data-base-days="6–9 working days"
+                  data-base-name="Business · Professional Business Website"
+                  data-includes=""
+                >
+                  Business · 5 Pages (₹11,999)
+                </button>
+                <button
+                  type="button"
+                  class="est-chip is-selected"
+                  data-base-id="ecommerce"
+                  data-base-price="14999"
+                  data-base-days="10–14 working days"
+                  data-base-name="E-commerce / Custom Web Platform"
+                  data-includes="payment-gateway"
+                >
+                  E-commerce / Custom (₹14,999+)
+                </button>
+                <button
+                  type="button"
+                  class="est-chip"
+                  data-base-id="signature"
+                  data-base-price="19999"
+                  data-base-days="15–18 working days"
+                  data-base-name="Signature Pro · Flagship Brand & Booking System"
+                  data-includes="local-seo,scroll-anim,business-card,payment-gateway"
+                >
+                  Signature Pro · Full System (₹19,999+)
+                </button>
+              </div>
+            </div>
+
+            <div class="est-group" style="margin-bottom: 0;">
+              <span class="est-label">2. Optional Add-ons (Click to Toggle)</span>
+              <div class="est-options" id="estAddonOptions">
+                <button
+                  type="button"
+                  class="est-chip"
+                  data-addon-id="local-seo"
+                  data-addon-price="1999"
+                  data-addon-name="Local SEO Setup"
+                >
+                  + Local SEO Setup (₹1,999)
+                </button>
+                <button
+                  type="button"
+                  class="est-chip"
+                  data-addon-id="scroll-anim"
+                  data-addon-price="1499"
+                  data-addon-name="Advanced Scroll Animations"
+                >
+                  + Advanced Scroll Animations (₹1,499)
+                </button>
+                <button
+                  type="button"
+                  class="est-chip"
+                  data-addon-id="business-card"
+                  data-addon-price="999"
+                  data-addon-name="Business Card Design"
+                >
+                  + Business Card Design (₹999)
+                </button>
+                <button
+                  type="button"
+                  class="est-chip"
+                  data-addon-id="payment-gateway"
+                  data-addon-price="2499"
+                  data-addon-name="Payment Gateway Integration"
+                >
+                  + Payment Gateway Integration (₹2,499)
+                </button>
+              </div>
+
+              <div class="est-notes">
+                <span>WhatsApp enquiry functionality is already included in Starter &amp; Business packages at no extra cost.</span>
+                <span>Payment gateway integration is an implementation fee; gateway account approval, transaction charges and provider fees are separate.</span>
+                <span>Business card design includes digital and print-ready artwork; physical printing is not included.</span>
+                <span>Local SEO setup covers one-time on-page &amp; local setup (separate from ongoing SEO services) and is not a guarantee of Google ranking.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="est-summary">
+            <small>ESTIMATED INVESTMENT</small>
+            <div class="est-price" id="estTotalDisplay">₹14,999+</div>
+            <div class="est-timeline">Estimated Delivery: <strong id="estDaysDisplay">10–14 working days</strong></div>
+            <ul class="est-list" id="estSummaryList">
+              <li>
+                <span class="est-item-name">E-commerce / Custom Web Platform</span>
+                <span class="est-item-price">₹14,999+</span>
+              </li>
+              <li class="est-included-row">
+                <span class="est-item-name">Payment Gateway &amp; WhatsApp Ordering</span>
+                <span class="est-item-price">Included</span>
+              </li>
+            </ul>
+            <a href="booking.html?plan=ecommerce" class="btn btn-ivory btn-block magnetic" id="estBookingBtn" data-page-link style="margin-bottom: 0.65rem;">
+              <span>Proceed to 50% Advance Payment</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#contact" class="btn btn-outline-light btn-block" id="estWhatsappBtn" target="_blank" rel="noopener noreferrer">
+              <span>Request This Quote on WhatsApp</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 4 Transparent Website Packages in 1 Single Row (₹6,999 / ₹11,999 / ₹14,999+ / ₹19,999+) -->
+        <div class="pricing-grid">
+          <!-- PACKAGE 1: STARTER -->
+          <div class="price-card reveal">
+            <span class="plan-tag">STARTER · 3–5 WORKING DAYS</span>
+            <h3>1-Page Portfolio / Landing Website</h3>
+            <p class="plan-desc">
+              For freelancers, photographers, cafes, local professionals and personal brands.
+            </p>
+            <div class="price-val"><b>₹</b>6,999</div>
+            <ul class="plan-list">
+              <li>One professionally designed landing page</li>
+              <li>Custom responsive mobile and tablet layout</li>
+              <li>About, services and contact sections</li>
+              <li>WhatsApp and click-to-call buttons</li>
+              <li>Social media links</li>
+              <li>Basic SEO metadata (page title &amp; description)</li>
+              <li>Two rounds of design revisions</li>
+            </ul>
+            <a
+              href="booking.html?plan=starter"
+              class="btn btn-outline btn-block"
+              data-page-link
+            >
+              Choose Starter Plan →
+            </a>
+          </div>
+
+          <!-- PACKAGE 2: BUSINESS -->
+          <div class="price-card reveal">
+            <span class="plan-tag">BUSINESS · 6–9 WORKING DAYS</span>
+            <h3>Professional Business Website</h3>
+            <p class="plan-desc">
+              For growing Indian businesses, restaurants, clinics, event companies and startups.
+            </p>
+            <div class="price-val"><b>₹</b>11,999</div>
+            <ul class="plan-list">
+              <li>Up to 5 custom-designed pages</li>
+              <li>Premium and professional mobile-first UI</li>
+              <li>WhatsApp enquiry integration &amp; contact form</li>
+              <li>Google Maps integration</li>
+              <li>Basic on-page SEO (distinct from ongoing SEO)</li>
+              <li>Page titles and meta descriptions</li>
+              <li>XML sitemap generation &amp; Google Search Console setup</li>
+              <li>Two rounds of design revisions</li>
+              <li>30 days of post-launch bug-fix support</li>
+            </ul>
+            <a
+              href="booking.html?plan=business"
+              class="btn btn-outline btn-block"
+              data-page-link
+            >
+              Choose Business Plan →
+            </a>
+          </div>
+
+          <!-- PACKAGE 3: E-COMMERCE / CUSTOM -->
+          <div class="price-card is-popular reveal">
+            <span class="popular-badge">MOST POPULAR</span>
+            <span class="plan-tag">E-COMMERCE / CUSTOM · 10–14 WORKING DAYS</span>
+            <h3>E-commerce / Custom Web Platform</h3>
+            <p class="plan-desc">
+              For Indian online stores, clothing &amp; gift brands, wholesalers and custom platforms.
+            </p>
+            <div class="price-val"><b>₹</b>14,999 <span>starting</span></div>
+            <ul class="plan-list">
+              <li>Product catalogue, categories &amp; product detail pages</li>
+              <li>Shopping cart &amp; basic order management</li>
+              <li>Admin dashboard according to agreed scope</li>
+              <li>Payment gateway implementation where required</li>
+              <li>WhatsApp ordering option &amp; mobile-first design</li>
+              <li>Basic product SEO setup</li>
+              <li>Testing, deployment, client handover &amp; basic training</li>
+              <li>45 days of post-launch bug-fix support</li>
+            </ul>
+            <p class="plan-note">
+              Note: Advanced features, large product catalogues, vendor systems, complex inventory
+              and custom integrations require a separate quotation.
+            </p>
+            <a
+              href="booking.html?plan=ecommerce"
+              class="btn btn-dark btn-block magnetic"
+              data-page-link
+            >
+              Discuss Custom Project →
+            </a>
+          </div>
+
+          <!-- PACKAGE 4: SIGNATURE PRO (FLAGSHIP) -->
+          <div class="price-card is-flagship reveal">
+            <span class="flagship-badge">FLAGSHIP · FULL SYSTEM</span>
+            <span class="plan-tag">SIGNATURE PRO · 15–18 WORKING DAYS</span>
+            <h3>Flagship Brand &amp; Booking System</h3>
+            <p class="plan-desc">
+              For event planners, wedding studios, venues &amp; growing brands that want a complete high-converting system.
+            </p>
+            <div class="price-val"><b>₹</b>19,999 <span>starting</span></div>
+            <ul class="plan-list">
+              <li>Up to 10 bespoke pages + live work / case study showcase</li>
+              <li>Interactive Package / Cost Calculator for WhatsApp leads</li>
+              <li>50/50 Advance Milestone Booking Page + Razorpay setup</li>
+              <li>Custom scroll animations &amp; interactive motion (no generic template look)</li>
+              <li>One-time Local City SEO + Google Schema &amp; GA4 tracking</li>
+              <li>Matching Digital &amp; Print-Ready Business Card + QR Code</li>
+              <li>4G/5G speed optimization &amp; custom domain launch</li>
+              <li>3 revision rounds + 60 days priority bug-fix support &amp; handover call</li>
+            </ul>
+            <p class="plan-note">
+              Includes all 4 optional add-ons built in. Custom third-party ERP/CRM integrations or
+              multi-vendor marketplaces are quoted separately.
+            </p>
+            <a
+              href="booking.html?plan=signature"
+              class="btn btn-ivory btn-block magnetic"
+              data-page-link
+            >
+              Book Signature Pro →
+            </a>
+          </div>
+        </div>
+
+        <!-- Pricing Transparency Section -->
+        <div class="transparency-box reveal" id="pricing-notes">
+          <div class="transparency-head">
+            <h3>Important Things to Know</h3>
+            <span>Clear &amp; Transparent Terms</span>
+          </div>
+          <ul class="transparency-list">
+            <li>Domain registration and hosting are charged separately unless specifically mentioned.</li>
+            <li>Final pricing depends on project requirements and agreed features.</li>
+            <li>A 50% advance payment is required to begin the project.</li>
+            <li>Remaining payments are collected according to the agreed project milestones.</li>
+            <li>Delivery timelines begin after advance payment and receipt of all required content, images and information.</li>
+            <li>Two rounds of revisions are included in the specified packages.</li>
+            <li>Additional features and revisions may incur additional charges.</li>
+            <li>Third-party subscriptions, paid plugins, payment gateway charges and transaction fees are separate.</li>
+            <li>Thirty-day bug-fix support is not the same as unlimited maintenance or new feature development.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         08. EMBEDDED EXECUTIVE BUSINESS CARD PREVIEW BAND
+         ======================================================== -->
+    <section class="card-teaser-section">
+      <div class="container card-teaser-grid">
+        <a href="card.html" class="mini-exec-card reveal" data-page-link data-cursor="FLIP" aria-label="Open official gold foil business card">
+          <div class="mec-mid">
+            <svg class="mec-crest" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 64" width="54" height="40" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="goldFoilMini" x1="8" y1="6" x2="76" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FCEBB6"/>
+                  <stop offset="30%" stop-color="#D7A449"/>
+                  <stop offset="55%" stop-color="#FFF3C8"/>
+                  <stop offset="80%" stop-color="#B8822D"/>
+                  <stop offset="100%" stop-color="#EAC678"/>
+                </linearGradient>
+              </defs>
+              <rect x="19" y="5" width="46" height="46" rx="12" stroke="url(#goldFoilMini)" stroke-width="1.65"/>
+              <path d="M49 17.5C47.4 15.1 44.3 13.7 40.6 13.7C35.2 13.7 31.4 16.5 31.4 20.6C31.4 24.7 34.4 26.6 40.1 27.6C45.1 28.5 47.2 29.7 47.2 32.2C47.2 34.8 44.6 36.5 40.7 36.5C37.1 36.5 34.6 35 33.4 32.6" stroke="url(#goldFoilMini)" stroke-width="3.7" stroke-linecap="round"/>
+              <path d="M31.5 43.2H45.5" stroke="url(#goldFoilMini)" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="51.6" cy="43.2" r="2.2" fill="url(#goldFoilMini)"/>
+            </svg>
+            <strong data-bind="name">SAGAR WEB STUDIO</strong>
+            <div class="mec-ornament" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+            <p>Web Design · Development · SEO</p>
+            <span class="mec-tag">Custom websites crafted for Indian businesses.</span>
+          </div>
+          <div class="mec-bottom">
+            <span>Featured Work : ezeevent.in</span>
+            <b>Flip Card &amp; QR ↗</b>
+          </div>
+        </a>
+
+        <div class="reveal">
+          <span class="eyebrow">DIGITAL IDENTITY</span>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(2rem, 3.6vw, 2.9rem); line-height: 1.1; margin-bottom: 0.9rem;">
+            View my official <em class="italic-accent">Business Card</em>
+          </h2>
+          <p class="head-sub" style="margin-bottom: 1.6rem;">
+            Flip between front and back, scan the portfolio QR code, save my contact details in
+            one tap, or reach out directly on WhatsApp.
+          </p>
+          <a href="card.html" class="btn btn-dark btn-lg magnetic" data-page-link>
+            <span>Open Business Card</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         09. CONTACT & WHATSAPP LAUNCHPAD
+         ======================================================== -->
+    <section class="section contact-section" id="contact" data-track-section="contact">
+      <div class="container contact-grid">
+        <div class="contact-left reveal">
+          <span class="eyebrow">START A CONVERSATION</span>
+          <h2>Let’s build a website your clients <em class="italic-accent">remember immediately.</em></h2>
+          <p class="contact-intro">
+            Message me with your business name and city. I reply personally on WhatsApp with honest
+            ideas, clear ₹ pricing, and a realistic launch date.
+          </p>
+
+          <div class="direct-list">
+            <a href="#contact" class="direct-row" data-whatsapp-link data-whatsapp-message="Namaste Sagar, I visited sagarwebstudio.in and want to enquire about a website.">
+              <span>WhatsApp (Fastest Reply)</span>
+              <strong data-bind="phoneDisplay">+91 78489 98149 ↗</strong>
+            </a>
+            <a href="mailto:sagarwebstudio02@gmail.com" class="direct-row" data-email-link>
+              <span>Email</span>
+              <strong data-bind="email">sagarwebstudio02@gmail.com ↗</strong>
+            </a>
+            <a href="https://www.instagram.com/sagar_webstudio/" target="_blank" rel="noopener noreferrer" class="direct-row" data-instagram-link>
+              <span>Instagram</span>
+              <strong data-bind="instagramDisplay">@sagar_webstudio ↗</strong>
+            </a>
+            <a href="card.html" class="direct-row" data-page-link>
+              <span>Digital Business Card</span>
+              <strong>View, Flip &amp; Save Contact →</strong>
+            </a>
+          </div>
+        </div>
+
+        <form class="enquiry-card reveal" id="enquiryForm" novalidate>
+          <h3>Send a Quick WhatsApp Enquiry</h3>
+          <p class="form-sub">Fill these details to open a ready-to-send message directly on WhatsApp.</p>
+
+          <div class="field">
+            <label for="clientName">Your Name</label>
+            <input type="text" id="clientName" placeholder="e.g. Sagar Sethi" required />
+          </div>
+          <div class="field">
+            <label for="businessType">Your Business &amp; City</label>
+            <input type="text" id="businessType" placeholder="e.g. Event Planner in Jaipur, Clinic in Pune" required />
+          </div>
+          <div class="field">
+            <label for="projectType">Website Needed</label>
+            <select id="projectType">
+              <option value="Starter – 1-Page Portfolio / Landing Website (₹6,999)">Starter – 1-Page Portfolio / Landing Website (₹6,999)</option>
+              <option value="Business – Professional Business Website (₹11,999)" selected>
+                Business – Professional Business Website (₹11,999)
+              </option>
+              <option value="E-commerce / Custom Web Platform (Starting ₹14,999)">E-commerce / Custom Web Platform (Starting ₹14,999)</option>
+              <option value="Signature Pro – Flagship Brand & Booking System (Starting ₹19,999)">Signature Pro – Flagship Brand &amp; Booking System (Starting ₹19,999)</option>
+              <option value="Website Redesign + Local SEO Setup">Website Redesign + Local SEO Setup</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="projectNote">Project Details (Optional)</label>
+            <textarea id="projectNote" rows="3" placeholder="Share your goals, timeline, or Instagram link..."></textarea>
+          </div>
+
+          <div class="form-btns">
+            <button type="submit" class="btn btn-whatsapp btn-lg btn-block magnetic">
+              <span>Send Enquiry on WhatsApp</span><span class="arrow" aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="btn btn-subtle btn-block" id="copyEnquiryBtn">
+              Copy Enquiry Message Instead
+            </button>
+          </div>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         10. CINEMATIC DARK FINALE ("GOT A PROJECT? LET'S BUILD IT TOGETHER.")
+         ======================================================== -->
+    <section class="finale-section" id="finale">
+      <div class="finale-beam" aria-hidden="true"></div>
+      <div class="container finale-inner reveal">
+        <div class="finale-avail">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>AVAILABLE FOR NEW PROJECTS · INDIA</span>
+        </div>
+        <h2>
+          Got a project?<br />
+          <em class="italic-gold">Let’s build it together.</em>
+        </h2>
+        <p>
+          Taking on custom business websites, booking platforms, e-commerce stores, and Google SEO
+          builds across India. Message me directly and I’ll get back to you within the same day.
+        </p>
+        <div class="finale-ctas">
+          <a
+            href="#contact"
+            class="btn btn-ivory btn-lg magnetic"
+            data-whatsapp-link
+            data-whatsapp-message="Namaste Sagar, I saw sagarwebstudio.in and want to start a website project together."
+          >
+            <span>Start on WhatsApp</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#pricing" class="btn btn-outline-light btn-lg">
+            <span>View ₹ Packages</span>
+          </a>
+          <a href="card.html" class="btn btn-outline-light btn-lg" data-page-link>
+            <span>Business Card</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Dark Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col-brand">
+        <a href="index.html" class="footer-logo-wrap">
+          <img src="logo.svg" alt="Sagar Web Studio logo" class="footer-logo-img" width="34" height="34" />
+          <span class="footer-logo">Sagar <em>Web Studio</em></span>
+        </a>
+        <span class="footer-role" data-bind="tagline">Web Design, Development &amp; SEO • India</span>
+        <p class="footer-bio">
+          Designing, animating, and ranking standout websites for Indian businesses, startups, and
+          independent professionals.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <a href="index.html">Home</a>
+        <a href="work.html" data-page-link>Work &amp; Case Studies</a>
+        <a href="seo.html" data-page-link>SEO &amp; Speed Lab</a>
+        <a href="card.html" data-page-link>Business Card</a>
+        <a href="#pricing">Pricing &amp; ₹ Estimator</a>
+      </div>
+
+      <div class="footer-col">
+        <a href="#contact" data-whatsapp-link data-whatsapp-message="Namaste Sagar, I want to start a website project from sagarwebstudio.in.">
+          Start a project on WhatsApp
+        </a>
+        <a href="mailto:sagarwebstudio02@gmail.com" data-email-link data-bind="email">sagarwebstudio02@gmail.com</a>
+        <a href="https://www.instagram.com/sagar_webstudio/" target="_blank" rel="noopener noreferrer" data-instagram-link>
+          Instagram (<span data-bind="instagramDisplay">@sagar_webstudio</span>)
+        </a>
+        <a href="https://ezeevent.in" target="_blank" rel="noopener noreferrer" data-project-link>
+          Live Work: ezeevent.in ↗
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear">2026</span> Sagar Web Studio (<span data-bind="domain">SAGAR WEB STUDIO</span>) · Built in India</span>
+      <span class="footer-legal-links">
+        <a href="terms.html" data-page-link>Terms of Service</a>
+        <a href="privacy.html" data-page-link>Privacy Policy</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Full-Screen 3D Doorway Walkthrough Portal -->
+  <div class="door-portal" id="doorPortal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="portalTitle">
+    <div class="portal-ambient" id="portalAmbient" aria-hidden="true"></div>
+    <div class="portal-scroll">
+      <div class="container portal-inner">
+        <div class="portal-header">
+          <span class="portal-eyebrow" id="portalEyebrow">DOOR 01 · WEB DESIGN</span>
+          <h2 id="portalTitle">Business Websites</h2>
+          <p class="portal-lead" id="portalLead"></p>
+        </div>
+        <div class="portal-deck" id="portalDeck"></div>
+      </div>
+    </div>
+    <button type="button" class="portal-back-btn" id="closeDoorPortal">
+      <span aria-hidden="true">←</span>
+      <span>Back to the doors</span>
+    </button>
+  </div>
+
+  <!-- Full-Screen Editorial Case Study Modal -->
+  <div class="modal-backdrop" id="caseStudyModal" hidden aria-hidden="true">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="csTitle">
+      <div class="modal-topbar">
+        <span class="modal-crumb" id="csCrumb">CASE STUDY 01</span>
+        <button type="button" class="modal-close" id="closeCaseModal" aria-label="Close case study">
+          <span>Close</span><span aria-hidden="true">✕</span>
+        </button>
+      </div>
+      <div class="modal-body" id="caseModalBody"></div>
+    </div>
+  </div>
+
+  <!-- SEO Playbook Guide Modal -->
+  <div class="modal-backdrop" id="guideModal" hidden aria-hidden="true">
+    <div class="guide-sheet" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+      <div class="modal-topbar dark-topbar">
+        <span class="modal-crumb" id="guideKicker">SEO PLAYBOOK</span>
+        <button type="button" class="modal-close dark-close" id="closeGuideModal" aria-label="Close guide">
+          <span>Close</span><span aria-hidden="true">✕</span>
+        </button>
+      </div>
+      <div class="guide-body" id="guideModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Mobile Sticky Action Bar -->
+  <div class="mobile-sticky-bar" aria-label="Quick actions">
+    <button type="button" class="sticky-work" data-open-case="ezeevent">ezeevent.in</button>
+    <a href="#contact" class="sticky-wa" data-whatsapp-link data-whatsapp-message="Namaste Sagar, I opened sagarwebstudio.in from Instagram and want a website.">
+      WhatsApp Now →
+    </a>
+  </div>
+
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

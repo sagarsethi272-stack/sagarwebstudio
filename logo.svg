@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Sagar Web Studio logo">
+  <defs>
+    <linearGradient id="swsBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B1714"/>
+      <stop offset="100%" stop-color="#110E0C"/>
+    </linearGradient>
+    <linearGradient id="swsAccent" x1="14" y1="14" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5744A"/>
+      <stop offset="100%" stop-color="#D8B278"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#swsBg)"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="12" stroke="url(#swsAccent)" stroke-opacity="0.42" stroke-width="1.3"/>
+  <!-- Architectural S Monogram -->
+  <path d="M40.5 20.5C38.7 17.7 35.1 16 30.8 16C24.5 16 20 19.3 20 24.1C20 28.9 23.6 31.1 30.2 32.3C36 33.4 38.4 34.7 38.4 37.6C38.4 40.7 35.4 42.7 30.9 42.7C26.7 42.7 23.8 40.9 22.3 38.1" stroke="#FAF7F2" stroke-width="4.4" stroke-linecap="round"/>
+  <!-- Subtle Web Studio Base Accent Bar & Spark Dot -->
+  <path d="M20 49.5H36.5" stroke="url(#swsAccent)" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="44" cy="49.5" r="2.7" fill="#E5744A"/>
+</svg>

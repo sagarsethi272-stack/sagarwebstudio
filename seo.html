@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEO &amp; Speed Lab — How Sagar Ranks Indian Websites | SAGAR WEB STUDIO</title>
+  <meta
+    name="description"
+    content="Interactive Indian SEO & Speed Lab by Sagar (sagarwebstudio.in): Live Google Search Preview, Local City SEO, Google Maps alignment, and sub-second mobile performance."
+  />
+  <meta name="theme-color" content="#0A0812" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-curtain" id="pageCurtain" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span>READ</span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" data-page-link aria-label="Sagar Web Studio home">
+        <img src="logo.svg" alt="Sagar Web Studio logo" class="brand-logo" width="38" height="38" />
+        <span class="brand-stack">
+          <span class="brand-wordmark">Sagar <em>Web Studio</em></span>
+          <span class="brand-sub" data-bind="domain">sagarwebstudio.in</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html" data-page-link>Home</a>
+        <a href="work.html" data-page-link>Work</a>
+        <a href="seo.html" class="is-current">SEO Lab</a>
+        <a href="card.html" data-page-link>Business Card</a>
+        <a href="index.html#pricing" data-page-link>Pricing</a>
+        <a href="index.html#contact" data-page-link>Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#"
+          class="btn btn-dark btn-sm magnetic"
+          data-whatsapp-link
+          data-whatsapp-message="Namaste Sagar, I saw your SEO Lab on sagarwebstudio.in and want help ranking my website on Google."
+        >
+          <span>Request SEO Audit</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="index.html" data-page-link>Home</a>
+        <a href="work.html" data-page-link>Work &amp; Case Studies</a>
+        <a href="seo.html">SEO &amp; Speed Lab</a>
+        <a href="card.html" data-page-link>Digital Business Card</a>
+        <a href="index.html#contact" data-page-link>Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="subpage-hero dark-subpage">
+      <canvas class="ambient-canvas" id="ambientCanvas" data-dark-canvas aria-hidden="true"></canvas>
+      <div class="seo-glow-bg" aria-hidden="true"></div>
+      <div class="container" style="position: relative; z-index: 3;">
+        <span class="eyebrow eyebrow-violet">SEO &amp; SPEED LAB · INDIA</span>
+        <h1>How I Get Indian Businesses <em class="italic-violet">Found on Google</em></h1>
+        <p>
+          Great animations impress visitors who land on your website — clean SEO brings new
+          customers searching on Google and Google Maps every single day.
+        </p>
+
+        <div class="gauges-row" style="justify-content: flex-start; margin-top: 2.2rem;">
+          <div class="gauge">
+            <div class="gauge-ring" style="--pct: 99"><div class="gauge-inner">99</div></div>
+            <span>Mobile Speed</span>
+          </div>
+          <div class="gauge">
+            <div class="gauge-ring" style="--pct: 100"><div class="gauge-inner">100</div></div>
+            <span>On-Page SEO</span>
+          </div>
+          <div class="gauge">
+            <div class="gauge-ring" style="--pct: 98"><div class="gauge-inner">98</div></div>
+            <span>Best Practices</span>
+          </div>
+          <div class="gauge">
+            <div class="gauge-ring" style="--pct: 100"><div class="gauge-inner">100</div></div>
+            <span>Local Schema</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seo-section" style="padding-top: 4rem;">
+      <div class="seo-glow-bg" aria-hidden="true"></div>
+      <div class="container">
+        <!-- Live Google Search Simulator -->
+        <div class="serp-sim reveal" style="margin-top: 0;">
+          <div class="serp-controls">
+            <h3>Live Google Search Result Simulator</h3>
+            <p>Type your business category and Indian city to preview how I format your Google title, URL, and meta description:</p>
+            <div class="serp-inputs">
+              <input type="text" id="serpBiz" value="Dental Clinic" placeholder="e.g. Event Planner, Salon" aria-label="Business type" />
+              <input type="text" id="serpCity" value="Bengaluru" placeholder="e.g. Delhi, Mumbai, Jaipur" aria-label="City" />
+            </div>
+          </div>
+
+          <div class="serp-preview-card" aria-live="polite">
+            <div class="serp-searchbar">
+              <span id="serpQueryText">best dental clinic in bengaluru</span>
+              <span>🔍</span>
+            </div>
+            <div class="serp-site-row">
+              <span class="serp-favicon">S</span>
+              <span class="serp-url" id="serpUrlText">https://yourbrand.in › bengaluru-services</span>
+            </div>
+            <strong class="serp-title" id="serpTitleText">Best Dental Clinic in Bengaluru | Instant WhatsApp Quote</strong>
+            <p class="serp-desc" id="serpDescText">
+              Trusted dental clinic serving Bengaluru &amp; nearby areas. Explore verified packages,
+              transparent ₹ pricing, real work gallery, and book directly on WhatsApp.
+            </p>
+            <div class="serp-sitelinks">
+              <span>Services &amp; Pricing →</span>
+              <span>Live Work Gallery →</span>
+              <span>WhatsApp Booking →</span>
+              <span>Google Maps Location →</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="seo-cards-grid">
+          <article class="seo-card reveal" data-open-guide="google-seo" data-cursor="READ" tabindex="0" role="button">
+            <div class="seo-card-spotlight" aria-hidden="true"></div>
+            <div class="seo-monogram" aria-hidden="true">SEO</div>
+            <span class="seo-kicker">GOOGLE &amp; AI SEARCH</span>
+            <h3>How I Structure Your Site to Rank on Google &amp; AI Search</h3>
+            <p>Clean semantic headings, JSON-LD business schema, XML sitemap, and search-ready service copy.</p>
+            <span class="seo-read">Read breakdown →</span>
+          </article>
+
+          <article class="seo-card reveal" data-open-guide="local-seo" data-cursor="READ" tabindex="0" role="button">
+            <div class="seo-card-spotlight" aria-hidden="true"></div>
+            <div class="seo-monogram" aria-hidden="true">LOC</div>
+            <span class="seo-kicker">LOCAL INDIA SEO</span>
+            <h3>Local City SEO: Winning Google Maps &amp; "Near Me" Searches</h3>
+            <p>Matching your website with Google Business Profile, Indian city keywords, and click-to-call signals.</p>
+            <span class="seo-read">Read breakdown →</span>
+          </article>
+
+          <article class="seo-card reveal" data-open-guide="conversion-ux" data-cursor="READ" tabindex="0" role="button">
+            <div class="seo-card-spotlight" aria-hidden="true"></div>
+            <div class="seo-monogram" aria-hidden="true">UX</div>
+            <span class="seo-kicker">CONVERSION DESIGN</span>
+            <h3>Why Pretty Websites Still Lose Enquiries — And My 5-Part Fix</h3>
+            <p>Clear above-the-fold offer, real proof, transparent ₹ plans, and thumb-zone WhatsApp actions.</p>
+            <span class="seo-read">Read breakdown →</span>
+          </article>
+
+          <article class="seo-card reveal" data-open-guide="mobile-speed" data-cursor="READ" tabindex="0" role="button">
+            <div class="seo-card-spotlight" aria-hidden="true"></div>
+            <div class="seo-monogram" aria-hidden="true">⚡</div>
+            <span class="seo-kicker">4G / 5G SPEED</span>
+            <h3>Sub-Second Mobile Loading Without Heavy Bloated Templates</h3>
+            <p>Clean custom code and GPU-smooth motion built for Indian 4G and 5G smartphones.</p>
+            <span class="seo-read">Read breakdown →</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="week-band">
+      <div class="week-arc" aria-hidden="true"></div>
+      <div class="container week-grid">
+        <div class="week-title-col reveal">
+          <h2>Need an SEO-Ready <em class="italic-copper">Website?</em></h2>
+        </div>
+        <div class="week-copy-col reveal">
+          <p class="week-lead">
+            Every Professional Business Website I build (₹11,999) includes basic on-page SEO, XML
+            sitemap, Google Search Console setup, and fast mobile speed from day one.
+          </p>
+          <a href="#" class="btn btn-ivory btn-lg magnetic" data-whatsapp-link data-whatsapp-message="Namaste Sagar, I saw your SEO Lab page on sagarwebstudio.in and want an SEO-ready website for my business.">
+            <span>DISCUSS SEO + WEBSITE</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col-brand">
+        <a href="index.html" class="footer-logo-wrap" data-page-link>
+          <img src="logo.svg" alt="Sagar Web Studio logo" class="footer-logo-img" width="34" height="34" />
+          <span class="footer-logo">Sagar <em>Web Studio</em></span>
+        </a>
+        <span class="footer-role" data-bind="tagline">Web Design, Development &amp; SEO • India</span>
+      </div>
+      <div class="footer-col">
+        <a href="index.html" data-page-link>Home</a>
+        <a href="work.html" data-page-link>Work &amp; Case Studies</a>
+        <a href="seo.html">SEO &amp; Speed Lab</a>
+        <a href="card.html" data-page-link>Business Card</a>
+      </div>
+      <div class="footer-col">
+        <a href="#" data-whatsapp-link>WhatsApp (<span data-bind="phoneDisplay">+91 78489 98149</span>)</a>
+        <a href="mailto:sagarwebstudio02@gmail.com" data-email-link data-bind="email">sagarwebstudio02@gmail.com</a>
+        <a href="https://www.instagram.com/sagar_webstudio/" target="_blank" rel="noopener noreferrer" data-instagram-link>Instagram (<span data-bind="instagramDisplay">@sagar_webstudio</span>)</a>
+        <a href="https://ezeevent.in" target="_blank" rel="noopener noreferrer" data-project-link>Live Work: ezeevent.in ↗</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear">2026</span> Sagar Web Studio (<span data-bind="domain">SAGAR WEB STUDIO</span>) · Built in India</span>
+      <span class="footer-legal-links">
+        <a href="terms.html" data-page-link>Terms of Service</a>
+        <a href="privacy.html" data-page-link>Privacy Policy</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- SEO Playbook Guide Modal -->
+  <div class="modal-backdrop" id="guideModal" hidden aria-hidden="true">
+    <div class="guide-sheet" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+      <div class="modal-topbar dark-topbar">
+        <span class="modal-crumb" id="guideKicker">SEO PLAYBOOK</span>
+        <button type="button" class="modal-close dark-close" id="closeGuideModal" aria-label="Close guide"><span>Close</span><span>✕</span></button>
+      </div>
+      <div class="guide-body" id="guideModalBody"></div>
+    </div>
+  </div>
+
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

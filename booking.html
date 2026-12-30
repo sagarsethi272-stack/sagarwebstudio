@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>50% Advance Booking — Sagar Web Studio | SAGAR WEB STUDIO</title>
+  <meta
+    name="description"
+    content="Secure 50% advance milestone booking for Sagar Web Studio website packages. Pay half to begin work and the remaining half only after work is complete."
+  />
+  <meta name="theme-color" content="#14110E" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="booking.css" />
+</head>
+<body>
+  <!-- Minimal Executive Header -->
+  <header class="bk-header no-print">
+    <div class="bk-container bk-header-inner">
+      <a href="index.html#pricing" class="bk-back">
+        <span aria-hidden="true">←</span>
+        <span>Back to Pricing</span>
+      </a>
+
+      <a href="index.html" class="bk-brand">
+        <img src="logo.svg" alt="Sagar Web Studio logo" width="32" height="32" />
+        <span>Sagar <em>Web Studio</em></span>
+      </a>
+
+      <span class="bk-secure-pill">50% MILESTONE BOOKING · INR (₹)</span>
+    </div>
+  </header>
+
+  <main class="bk-main">
+    <div class="bk-container">
+      <!-- ====================================================
+           VIEW 1: HALF PAYMENT CHECKOUT & NEGOTIATION VIEW
+           ==================================================== -->
+      <section id="checkoutView">
+        <div class="bk-intro">
+          <span class="bk-eyebrow">STEP 2 OF 2 · PROJECT BOOKING</span>
+          <h1>Pay <em class="italic-accent">50% Advance</em> to Start Your Website</h1>
+          <p>
+            Start your project safely with a transparent 50/50 payment milestone — pay half today
+            to reserve your slot and begin design, and pay the remaining half only after your
+            website is complete and approved by you.
+          </p>
+        </div>
+
+        <!-- Quick Plan Switcher -->
+        <div class="plan-switcher no-print" id="planSwitcher" role="group" aria-label="Change selected package">
+          <button type="button" class="sw-btn" data-plan="starter">
+            Starter · ₹6,999
+          </button>
+          <button type="button" class="sw-btn is-active" data-plan="business">
+            Business · ₹11,999
+          </button>
+          <button type="button" class="sw-btn" data-plan="ecommerce">
+            E-commerce / Custom · ₹14,999+
+          </button>
+          <button type="button" class="sw-btn" data-plan="signature">
+            Signature Pro · ₹19,999+
+          </button>
+        </div>
+
+        <div class="bk-grid">
+          <!-- LEFT COLUMN: MILESTONE BREAKDOWN + NEGOTIATE CARD -->
+          <div class="bk-left">
+            <!-- Order Summary Card -->
+            <div class="bk-card">
+              <div class="bk-card-head">
+                <div>
+                  <span class="bk-tag" id="bkPlanTag">BUSINESS · 6–9 WORKING DAYS</span>
+                  <h2 id="bkPlanName">Professional Business Website</h2>
+                </div>
+                <div class="bk-total-chip">
+                  <small>TOTAL ESTIMATE</small>
+                  <strong id="bkTotalCost">₹11,999</strong>
+                </div>
+              </div>
+
+              <ul class="bk-breakdown" id="bkBreakdownList">
+                <!-- Populated dynamically by booking.js -->
+              </ul>
+
+              <!-- 50/50 Visual Milestone Split -->
+              <div class="milestone-box">
+                <div class="milestone-step is-now">
+                  <div class="ms-dot">1</div>
+                  <div class="ms-info">
+                    <div class="ms-row">
+                      <strong>Half Payment Now (50% Advance)</strong>
+                      <span class="ms-badge now">DUE TODAY</span>
+                    </div>
+                    <p>Confirms your project slot and begins design &amp; development.</p>
+                  </div>
+                  <div class="ms-amount" id="bkHalfNow">₹6,000</div>
+                </div>
+
+                <div class="milestone-connector" aria-hidden="true"></div>
+
+                <div class="milestone-step is-later">
+                  <div class="ms-dot">2</div>
+                  <div class="ms-info">
+                    <div class="ms-row">
+                      <strong>Other Half After Work Complete (50% Balance)</strong>
+                      <span class="ms-badge later">AFTER APPROVAL</span>
+                    </div>
+                    <p>Payable only after you review the completed website and approve it for live launch.</p>
+                  </div>
+                  <div class="ms-amount" id="bkHalfLater">₹5,999</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Negotiate / Discuss Half Payment Card -->
+            <div class="negotiate-card">
+              <div class="neg-top">
+                <span class="neg-pill">FLEXIBLE DISCUSSION</span>
+                <h3>Want to negotiate or discuss the half payment first?</h3>
+                <p>
+                  If you want to customize features, adjust your budget, or discuss a different
+                  milestone split before making the 50% advance, contact me directly — no pressure.
+                </p>
+              </div>
+              <div class="neg-actions">
+                <a
+                  href="#"
+                  class="btn btn-whatsapp btn-block"
+                  id="negotiateWaBtn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Negotiate / Discuss Half Payment on WhatsApp</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <div class="neg-alt-row">
+                  <a href="#" id="negCallLink">Call: <strong data-bind="phoneDisplay">+91 78489 98149</strong></a>
+                  <span>·</span>
+                  <a href="#" id="negEmailLink" data-bind="email">sagarwebstudio02@gmail.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: CLIENT DETAILS & RAZORPAY CHECKOUT -->
+          <div class="bk-right">
+            <form class="pay-card" id="bookingForm" novalidate>
+              <div class="pay-card-top">
+                <span class="pay-kicker">RAZORPAY SECURE CHECKOUT</span>
+                <div class="pay-amount-hero">
+                  <small>50% ADVANCE PAYABLE TODAY</small>
+                  <strong id="payNowHero">₹6,000</strong>
+                </div>
+                <p class="pay-sub-balance">
+                  Remaining <strong id="payLaterHero">₹5,999</strong> due only after work is completed.
+                </p>
+              </div>
+
+              <div class="pay-form-body">
+                <!-- Anti-bot honeypot (kept hidden from real visitors) -->
+                <div class="hp-field" aria-hidden="true">
+                  <label for="bkWebsiteHp">Leave blank</label>
+                  <input type="text" id="bkWebsiteHp" name="website_hp" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <div class="field">
+                  <label for="bkName">Your Full Name *</label>
+                  <input type="text" id="bkName" maxlength="80" placeholder="e.g. Sagar Sethi" required />
+                </div>
+
+                <div class="field">
+                  <label for="bkPhone">WhatsApp / Phone Number *</label>
+                  <input type="tel" id="bkPhone" maxlength="20" placeholder="e.g. +91 98765 43210" required />
+                </div>
+
+                <div class="field">
+                  <label for="bkEmail">Email Address *</label>
+                  <input type="email" id="bkEmail" maxlength="120" placeholder="e.g. sagar@business.in" required />
+                </div>
+
+                <div class="field">
+                  <label for="bkBusiness">Business Name &amp; City (Optional)</label>
+                  <input type="text" id="bkBusiness" maxlength="100" placeholder="e.g. Royal Events, Jaipur" />
+                </div>
+
+                <button type="submit" class="btn btn-razorpay btn-lg btn-block" id="razorpayPayBtn">
+                  <span id="razorpayBtnLabel">Pay 50% Advance via Razorpay (₹6,000)</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+
+                <div class="pay-methods" aria-label="Supported Indian payment methods">
+                  <span>UPI (GPay · PhonePe · Paytm)</span>
+                  <i>·</i>
+                  <span>Debit / Credit Cards</span>
+                  <i>·</i>
+                  <span>NetBanking</span>
+                </div>
+
+                <div class="security-strip" aria-label="Payment security protections">
+                  <span>🔒 256-Bit HTTPS</span>
+                  <span>✓ Server-Verified Signature</span>
+                  <span>✓ No Card/UPI Stored</span>
+                </div>
+
+                <p class="pay-feedback" id="bkFeedback" role="status" aria-live="polite"></p>
+
+                <div class="pay-trust-note">
+                  <span>✓</span>
+                  <p>
+                    Delivery timeline (<strong id="bkDeliveryNote">6–9 working days</strong>)
+                    begins after 50% advance payment and receipt of your required content &amp;
+                    images. By proceeding, you agree to our
+                    <a href="terms.html" style="color: var(--copper); font-weight: 600;">Terms of Service</a>
+                    and
+                    <a href="privacy.html" style="color: var(--copper); font-weight: 600;">Privacy Policy</a>.
+                  </p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           VIEW 2: POST-PAYMENT CONFIRMATION ("HALF PAYMENT DONE")
+           ==================================================== -->
+      <section class="confirm-section" id="paidConfirmationView" hidden>
+        <div class="confirm-card">
+          <div class="confirm-icon" aria-hidden="true">✓</div>
+          <span class="confirm-pill" id="rcStatusPill">VERIFIED HALF PAYMENT DONE · PROJECT SLOT CONFIRMED</span>
+          <h2 id="rcHeading">50% Advance Payment Received!</h2>
+          <p class="confirm-lead">
+            Thank you, <strong id="rcClientName">Client</strong>. Your <strong>50% advance payment</strong>
+            is complete and your project with <strong>Sagar Web Studio</strong> is now booked.
+            The <strong>other half</strong> is payable <strong>only after your website work is complete</strong>
+            and approved by you.
+          </p>
+
+          <!-- Milestone Status Progress Bar -->
+          <div class="rc-milestones">
+            <div class="rc-ms is-paid">
+              <span class="rc-ms-status">✓ PAID TODAY</span>
+              <strong>50% Advance Payment</strong>
+              <div class="rc-ms-amt" id="rcPaidAmount">₹6,000</div>
+              <small>Half payment is done</small>
+            </div>
+            <div class="rc-ms is-pending">
+              <span class="rc-ms-status">DUE AFTER WORK COMPLETE</span>
+              <strong>Other Half (50% Balance)</strong>
+              <div class="rc-ms-amt" id="rcRemainingAmount">₹5,999</div>
+              <small>Pay only after final review &amp; approval</small>
+            </div>
+          </div>
+
+          <!-- Detailed Receipt Table -->
+          <div class="rc-details">
+            <div class="rc-row">
+              <span>Payment Reference ID</span>
+              <strong id="rcPayId">RZP-CONFIRMED</strong>
+            </div>
+            <div class="rc-row">
+              <span>Date</span>
+              <strong id="rcDate">Today</strong>
+            </div>
+            <div class="rc-row">
+              <span>Selected Package</span>
+              <strong id="rcPackageName">Professional Business Website</strong>
+            </div>
+            <div class="rc-row" id="rcAddonsRow" hidden>
+              <span>Optional Add-ons</span>
+              <strong id="rcAddonsText">—</strong>
+            </div>
+            <div class="rc-row">
+              <span>Total Project Value</span>
+              <strong id="rcTotalValue">₹11,999</strong>
+            </div>
+            <div class="rc-row">
+              <span>Estimated Delivery</span>
+              <strong id="rcTimeline">6–9 working days (after content received)</strong>
+            </div>
+          </div>
+
+          <div class="rc-actions no-print">
+            <a
+              href="#"
+              class="btn btn-whatsapp btn-lg"
+              id="rcSendWaBtn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Send Payment Confirmation on WhatsApp</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="btn btn-outline btn-lg" id="rcPrintBtn">
+              Print / Save Receipt
+            </button>
+            <a href="index.html" class="btn btn-subtle btn-lg">
+              Back to Website
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ====================================================
+       RAZORPAY GATEWAY SETUP / PREVIEW MODAL
+       (Shown only until Sagar pastes his real Razorpay Key ID
+       or Payment Link in site-config.js)
+       ==================================================== -->
+  <div class="rzp-backdrop" id="rzpPreviewModal" hidden aria-hidden="true">
+    <div class="rzp-modal" role="dialog" aria-modal="true" aria-labelledby="rzpModalTitle">
+      <div class="rzp-modal-head">
+        <div>
+          <span class="rzp-modal-tag">RAZORPAY READY · SETUP PREVIEW</span>
+          <h3 id="rzpModalTitle">Connect Your Razorpay Account</h3>
+        </div>
+        <button type="button" class="rzp-close" id="closeRzpModal" aria-label="Close">✕</button>
+      </div>
+
+      <div class="rzp-modal-body">
+        <p>
+          Your 50% advance checkout for <strong id="rzpModalAmount">₹6,000</strong>
+          (<span id="rzpModalPlan">Business Plan</span>) is wired and ready for Razorpay.
+        </p>
+
+        <div class="rzp-setup-box">
+          <strong>To activate live tamper-proof Razorpay payments:</strong>
+          <p>
+            Deploy to Vercel and add <code>RAZORPAY_KEY_ID</code>,
+            <code>RAZORPAY_KEY_SECRET</code>, and <code>RAZORPAY_WEBHOOK_SECRET</code> in
+            <strong>Project Settings → Environment Variables</strong> (never put your secret key in
+            browser JS). Your server APIs (<code>/api/create-order</code> &amp;
+            <code>/api/verify-payment</code>) are already built and ready.
+          </p>
+        </div>
+
+        <div class="rzp-modal-actions">
+          <button type="button" class="btn btn-razorpay btn-block" id="simulateSuccessBtn">
+            Preview "Half Payment Done" Confirmation Screen →
+          </button>
+          <a
+            href="#"
+            class="btn btn-whatsapp btn-block"
+            id="rzpFallbackWaBtn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Or Confirm &amp; Pay via WhatsApp / UPI ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="site-config.js"></script>
+  <script src="booking.js"></script>
+</body>
+</html>

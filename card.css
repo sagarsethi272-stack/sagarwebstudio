@@ -1,0 +1,784 @@
+/* ============================================================
+   SAGAR WEB STUDIO — 500 GSM VELVET & RAISED GOLD FOIL CARD
+   Classic symmetrical luxury edition
+   ============================================================ */
+
+:root {
+  --studio-bg: #f3eee6;
+  --studio-surface: #ffffff;
+  --studio-ink: #171412;
+  --studio-muted: #5d544c;
+  --studio-line: #e2d9cd;
+  --copper: #c85a32;
+
+  --font-classic: "Cormorant Garamond", "Fraunces", Georgia, serif;
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* 500 GSM Obsidian Black & Velvet Burgundy-Wine + Gold Foil Palette */
+  --velvet-bg:
+    radial-gradient(ellipse 68% 48% at 14% 2%, rgba(114, 24, 36, 0.78) 0%, rgba(62, 14, 21, 0.36) 44%, transparent 74%),
+    radial-gradient(ellipse 58% 46% at 86% 6%, rgba(102, 22, 34, 0.72) 0%, rgba(52, 13, 19, 0.3) 45%, transparent 74%),
+    radial-gradient(ellipse 62% 52% at 84% 96%, rgba(58, 36, 22, 0.34) 0%, transparent 66%),
+    linear-gradient(180deg, #270c11 0%, #14090a 36%, #0c0909 70%, #120c0a 100%);
+  --gold-foil: linear-gradient(
+    130deg,
+    #fcebb6 0%,
+    #d7a449 28%,
+    #fff3c8 50%,
+    #b8822d 75%,
+    #eac678 100%
+  );
+  --card-ink: #f7f1e7;
+  --card-muted: #d9c8b4;
+  --card-soft: #a79682;
+  --card-gold: #e4bf72;
+  --card-line: rgba(228, 191, 114, 0.38);
+  --card-corner: rgba(242, 212, 145, 0.78);
+  --card-qr-bg: #fcf8f0;
+  --card-qr-border: rgba(228, 191, 114, 0.72);
+  --card-shadow: 0 36px 76px rgba(14, 6, 8, 0.44),
+    0 10px 26px rgba(14, 6, 8, 0.28),
+    inset 0 1px 0 rgba(255, 225, 228, 0.16),
+    inset 0 -1px 0 rgba(228, 191, 114, 0.14);
+  --sheen-color: rgba(252, 235, 182, 0.14);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  background: radial-gradient(circle at 82% 8%, rgba(215, 164, 73, 0.14), transparent 44%),
+    radial-gradient(circle at 12% 90%, rgba(200, 90, 50, 0.08), transparent 44%),
+    var(--studio-bg);
+  color: var(--studio-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+.studio-container {
+  width: min(1080px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+/* ============================================================
+   TOPBAR & INTRO
+   ============================================================ */
+
+.studio-topbar {
+  border-bottom: 1px solid var(--studio-line);
+  background: rgba(243, 238, 230, 0.88);
+  backdrop-filter: blur(10px);
+}
+
+.topbar-inner {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--studio-muted);
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--studio-ink);
+}
+
+.topbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  flex-wrap: wrap;
+}
+
+.studio-badge {
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--studio-muted);
+  padding: 0.3rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid var(--studio-line);
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.studio-main {
+  padding: 2.6rem 0 4rem;
+}
+
+.studio-intro {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto 1.6rem;
+}
+
+.card-eyebrow {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--copper);
+  margin-bottom: 0.5rem;
+}
+
+.studio-intro h1 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.95rem, 3.8vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.italic-accent {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--copper);
+}
+
+.studio-intro p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--studio-muted);
+}
+
+/* ============================================================
+   FRONT / BACK SWITCHER
+   ============================================================ */
+
+.controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.view-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.32rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid var(--studio-line);
+  box-shadow: 0 4px 16px rgba(23, 20, 18, 0.05);
+}
+
+.mode-btn {
+  border: none;
+  background: transparent;
+  padding: 0.48rem 1.25rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--studio-muted);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.mode-btn.is-active {
+  background: #1d110c;
+  color: #fcebb6;
+}
+
+/* ============================================================
+   3D BUSINESS CARD STAGE (EXACT 3.5" x 2" RATIO)
+   ============================================================ */
+
+.card-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2.1rem;
+}
+
+.card-flip-scene {
+  width: min(560px, 100%);
+  perspective: 1400px;
+}
+
+.card-flipper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.75 / 1;
+  transform-style: preserve-3d;
+  transition: transform 0.82s var(--ease-silk);
+  cursor: pointer;
+  outline: none;
+}
+
+.card-flipper.is-flipped {
+  transform: rotateY(180deg);
+}
+
+/* ============================================================
+   500 GSM VELVET CARD SURFACE & GOLD FOIL SHEEN
+   ============================================================ */
+
+.bcard {
+  position: absolute;
+  inset: 0;
+  border-radius: 21px;
+  background: var(--velvet-bg);
+  color: var(--card-ink);
+  box-shadow: var(--card-shadow);
+  border: 1px solid rgba(255, 224, 210, 0.14);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+}
+
+.bcard-back {
+  transform: rotateY(180deg);
+}
+
+/* Tactile Velvet Soft-Touch Micro-Grain */
+.velvet-texture {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.09;
+  background-image: radial-gradient(rgba(255, 240, 210, 0.45) 0.55px, transparent 0.55px);
+  background-size: 5px 5px;
+}
+
+/* Dynamic Metallic Gold Light Sheen */
+.foil-sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    380px circle at var(--sx, 26%) var(--sy, 22%),
+    var(--sheen-color),
+    transparent 62%
+  );
+  transition: opacity 0.25s ease;
+}
+
+/* Classic Double-Inset Gold Foil Frame */
+.card-frame {
+  position: absolute;
+  inset: 13px;
+  border: 1px solid var(--card-line);
+  border-radius: 13px;
+  pointer-events: none;
+}
+
+.card-frame::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 0.5px solid rgba(223, 186, 109, 0.14);
+  border-radius: 9px;
+}
+
+.corner {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  border-color: var(--card-corner);
+  border-style: solid;
+}
+
+.corner.tl {
+  top: -1px;
+  left: -1px;
+  border-width: 1.8px 0 0 1.8px;
+  border-radius: 6px 0 0 0;
+}
+
+.corner.tr {
+  top: -1px;
+  right: -1px;
+  border-width: 1.8px 1.8px 0 0;
+  border-radius: 0 6px 0 0;
+}
+
+.corner.bl {
+  bottom: -1px;
+  left: -1px;
+  border-width: 0 0 1.8px 1.8px;
+  border-radius: 0 0 0 6px;
+}
+
+.corner.br {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 1.8px 1.8px 0;
+  border-radius: 0 0 6px 0;
+}
+
+/* ============================================================
+   FRONT SIDE — CLASSIC CENTERED RAISED GOLD FOIL LAYOUT
+   ============================================================ */
+
+.front-inner.front-classic {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 1.45rem 2.15rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.classic-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-block: auto;
+  padding-top: 0.2rem;
+}
+
+.foil-crest {
+  margin-bottom: 0.42rem;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.75))
+    drop-shadow(0 0 12px rgba(228, 191, 114, 0.18));
+}
+
+/* Metallic Raised Gold Foil Typography */
+.foil-brand-title {
+  margin: 0;
+  font-family: var(--font-classic);
+  font-size: clamp(1.5rem, 3.4vw, 2.14rem);
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  line-height: 1.08;
+  background: var(--gold-foil);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1.5px 1.5px rgba(0, 0, 0, 0.78));
+}
+
+.foil-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin: 0.48rem 0 0.56rem;
+}
+
+.foil-ornament span {
+  width: 72px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #e4bf72, transparent);
+}
+
+.foil-ornament i {
+  font-style: normal;
+  font-size: 0.68rem;
+  color: var(--card-gold);
+}
+
+.foil-role {
+  margin: 0 0 0.28rem;
+  font-family: var(--font-display);
+  font-size: 0.71rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--card-ink);
+  opacity: 0.96;
+}
+
+.foil-tagline {
+  margin: 0;
+  font-family: var(--font-classic);
+  font-style: italic;
+  font-size: 0.98rem;
+  letter-spacing: 0.02em;
+  color: var(--card-muted);
+}
+
+.front-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--card-line);
+  font-size: 0.72rem;
+}
+
+.featured-credit,
+.front-url {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+}
+
+.meta-icon {
+  color: var(--card-gold);
+  flex-shrink: 0;
+}
+
+.featured-credit {
+  color: var(--card-muted);
+}
+
+.featured-credit strong {
+  color: var(--card-ink);
+  font-weight: 500;
+}
+
+.front-url {
+  font-family: var(--font-body);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--card-gold);
+}
+
+/* ============================================================
+   BACK SIDE — EXECUTIVE DETAILS + CLEAN GOLD-FRAMED QR
+   ============================================================ */
+
+.back-inner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 1.6rem 1.9rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.35rem;
+  align-items: center;
+}
+
+.back-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-width: 0;
+}
+
+.back-header {
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--card-line);
+}
+
+.back-brand {
+  display: block;
+  font-family: var(--font-classic);
+  font-size: 1.38rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.1;
+  background: var(--gold-foil);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.back-sub {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: var(--card-muted);
+  font-weight: 500;
+  margin-top: 0.16rem;
+}
+
+.contact-specs {
+  margin: 0.68rem 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.spec-row {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.48rem;
+}
+
+.spec-row dt {
+  font-family: var(--font-display);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--card-gold);
+  opacity: 0.85;
+}
+
+.spec-row dd {
+  margin: 0;
+  font-size: 0.79rem;
+  font-weight: 500;
+  color: var(--card-ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.spec-row dd a:hover {
+  color: var(--card-gold);
+}
+
+.back-services {
+  padding-top: 0.58rem;
+  border-top: 1px solid var(--card-line);
+  font-size: 0.66rem;
+  letter-spacing: 0.03em;
+  color: var(--card-soft);
+}
+
+.back-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+/* Crisp High-Contrast Gold-Framed QR Code (Instant Scan) */
+.qr-box {
+  width: 114px;
+  height: 114px;
+  padding: 8px;
+  border-radius: 13px;
+  background: var(--card-qr-bg);
+  border: 1.6px solid var(--card-qr-border);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.34),
+    0 0 0 3px rgba(223, 186, 109, 0.12);
+}
+
+.qr-box svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.qr-caption {
+  font-family: var(--font-display);
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--card-gold);
+  text-align: center;
+}
+
+/* ============================================================
+   MINIMAL ACTIONS PANEL
+   ============================================================ */
+
+.actions-panel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.76rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid #d5cabd;
+  background: var(--studio-surface);
+  color: var(--studio-ink);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s var(--ease-silk), background-color 0.2s ease,
+    border-color 0.2s ease, color 0.2s ease;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--studio-ink);
+}
+
+.action-primary {
+  background: #1d110c;
+  color: #fcebb6;
+  border-color: #1d110c;
+}
+
+.action-primary:hover {
+  background: #2f1c14;
+}
+
+.action-wa {
+  background: #15803d;
+  color: #ffffff;
+  border-color: #15803d;
+}
+
+.action-wa:hover {
+  background: #166534;
+  border-color: #166534;
+}
+
+.action-status {
+  margin: 1rem auto 0;
+  min-height: 1.3em;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #166534;
+}
+
+/* ============================================================
+   RESPONSIVE MOBILE POLISH
+   ============================================================ */
+
+@media (max-width: 640px) {
+  .studio-badge {
+    display: none;
+  }
+
+  .topbar-inner {
+    min-height: 56px;
+  }
+}
+
+@media (max-width: 540px) {
+  .bcard {
+    border-radius: 17px;
+  }
+
+  .card-frame {
+    inset: 8px;
+    border-radius: 10px;
+  }
+
+  .front-inner.front-classic {
+    padding: 0.95rem 1.1rem 0.9rem;
+  }
+
+  .classic-top-tag {
+    font-size: 0.48rem;
+  }
+
+  .foil-crest svg {
+    width: 48px;
+    height: 36px;
+  }
+
+  .foil-brand-title {
+    font-size: 1.15rem;
+    letter-spacing: 0.11em;
+  }
+
+  .foil-ornament {
+    margin: 0.3rem 0;
+  }
+
+  .foil-ornament span {
+    width: 28px;
+  }
+
+  .foil-role {
+    font-size: 0.56rem;
+    letter-spacing: 0.12em;
+  }
+
+  .foil-tagline {
+    font-size: 0.74rem;
+  }
+
+  .front-bottom {
+    padding-top: 0.44rem;
+    font-size: 0.54rem;
+  }
+
+  .meta-icon {
+    width: 11px;
+    height: 11px;
+  }
+
+  .back-inner {
+    padding: 0.92rem 1.05rem;
+    gap: 0.6rem;
+  }
+
+  .back-header {
+    padding-bottom: 0.36rem;
+  }
+
+  .back-brand {
+    font-size: 0.96rem;
+  }
+
+  .back-sub {
+    font-size: 0.54rem;
+    margin-top: 0.06rem;
+  }
+
+  .contact-specs {
+    margin: 0.34rem 0;
+    gap: 0.18rem;
+  }
+
+  .spec-row {
+    grid-template-columns: 35px minmax(0, 1fr);
+    gap: 0.32rem;
+  }
+
+  .spec-row dt {
+    font-size: 0.48rem;
+  }
+
+  .spec-row dd {
+    font-size: 0.61rem;
+  }
+
+  .qr-box {
+    width: 68px;
+    height: 68px;
+    padding: 4px;
+    border-radius: 9px;
+  }
+
+  .qr-caption {
+    font-size: 0.43rem;
+    letter-spacing: 0.08em;
+  }
+
+  .back-services {
+    padding-top: 0.34rem;
+    font-size: 0.52rem;
+    line-height: 1.28;
+  }
+
+  .action-btn {
+    width: 100%;
+  }
+}

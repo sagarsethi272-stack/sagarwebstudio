@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Work &amp; Demos — Sagar Web Studio | sagarwebstudio.in</title>
+  <meta
+    name="description"
+    content="Explore live websites and interactive demos built by Sagar Web Studio: ezeevent.in and AP Photography."
+  />
+  <meta name="theme-color" content="#14110E" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-curtain" id="pageCurtain" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span>OPEN</span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" data-page-link aria-label="Sagar Web Studio home">
+        <img src="logo.svg" alt="Sagar Web Studio logo" class="brand-logo" width="38" height="38" />
+        <span class="brand-stack">
+          <span class="brand-wordmark">Sagar <em>Web Studio</em></span>
+          <span class="brand-sub" data-bind="domain">sagarwebstudio.in</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html" data-page-link>Home</a>
+        <a href="work.html" class="is-current">Work</a>
+        <a href="seo.html" data-page-link>SEO Lab</a>
+        <a href="card.html" data-page-link>Business Card</a>
+        <a href="index.html#pricing" data-page-link>Pricing</a>
+        <a href="index.html#contact" data-page-link>Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#"
+          class="btn btn-dark btn-sm magnetic"
+          data-whatsapp-link
+          data-whatsapp-message="Namaste Sagar Web Studio, I saw your live projects on sagarwebstudio.in and want to build a similar website."
+        >
+          <span>Start a Project</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="index.html" data-page-link>Home</a>
+        <a href="work.html">Work &amp; Live Demos</a>
+        <a href="seo.html" data-page-link>SEO &amp; Speed Lab</a>
+        <a href="card.html" data-page-link>Digital Business Card</a>
+        <a href="index.html#contact" data-page-link>Contact &amp; Enquiry</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="subpage-hero">
+      <canvas class="ambient-canvas" id="ambientCanvas" aria-hidden="true"></canvas>
+      <div class="container" style="position: relative; z-index: 3;">
+        <span class="eyebrow">PORTFOLIO &amp; LIVE DEMOS</span>
+        <h1>Real projects, live <em class="italic-accent">websites &amp; demos</em></h1>
+        <p>
+          Explore our live client website (<strong>ezeevent.in</strong>) and live photography
+          studio demo (<strong>AP Photography</strong>). Click either showcase to open an
+          interactive live preview right here or visit it directly.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-pill is-active" data-filter="all">All Live Work (2)</button>
+          <button type="button" class="filter-pill" data-filter="client">Live Client (1)</button>
+          <button type="button" class="filter-pill" data-filter="photo-wedding">Photography Demo (1)</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="projects-stack">
+          <!-- 01: EZEEVENT.IN -->
+          <article class="project-row reveal" data-category="client events">
+            <div class="device-canvas" role="button" tabindex="0" data-open-case="ezeevent" data-cursor="OPEN">
+              <div class="canvas-arc" aria-hidden="true"></div>
+              <div class="tri-showcase">
+                <div class="tri-phone parallax-layer" data-parallax="-16">
+                  <div class="tri-phone-top"></div>
+                  <div class="tri-phone-body">
+                    <span class="tp-logo">ezeevent<b>.in</b></span>
+                    <h5>Book Your Event Easily</h5>
+                    <p>Weddings, parties &amp; corporate setups across India.</p>
+                    <span class="tp-pill">WhatsApp Quote</span>
+                    <div class="tp-card"><strong>Wedding Decor</strong><span>Custom Stage &amp; Lights</span></div>
+                  </div>
+                </div>
+                <div class="tri-sheet parallax-layer" data-parallax="12">
+                  <div class="ts-bar"><span>WHY EZEEVENT</span></div>
+                  <div class="ts-block">
+                    <div class="ts-mini-grid">
+                      <div><b>Fast</b><span>Mobile UI</span></div>
+                      <div><b>Direct</b><span>Booking</span></div>
+                      <div><b>SEO</b><span>Indexed</span></div>
+                    </div>
+                  </div>
+                  <div class="ts-feature"><strong>Transparent Packages</strong><p>Clear event categories built for mobile decisions.</p></div>
+                  <div class="ts-feature warm"><strong>1-Tap WhatsApp</strong><p>Instant enquiry flow with zero friction.</p></div>
+                  <div class="ts-footer">ezeevent.in</div>
+                </div>
+                <div class="tri-monitor parallax-layer" data-parallax="-8">
+                  <div class="monitor-bezel">
+                    <div class="monitor-screen">
+                      <div class="ms-nav"><span>ezeevent<b>.in</b></span><i>Weddings · Corporate · Contact</i></div>
+                      <div class="ms-hero">
+                        <span class="ms-kicker">LIVE INDIAN EVENT PLATFORM</span>
+                        <h4>Plan Celebrations Without Stress</h4>
+                        <p>Complete event booking experience designed for speed, clarity, and instant WhatsApp enquiries.</p>
+                        <div class="ms-btns"><span class="ms-b1">Get Event Quote</span><span class="ms-b2">Explore Services</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="monitor-stand" aria-hidden="true"><span></span></div>
+                </div>
+              </div>
+              <div class="canvas-footer">
+                <span class="capture-label"><span class="live-indicator"></span> EZEEVENT.IN · LIVE CAPTURE</span>
+                <span class="canvas-open-hint">Open Live Preview ↗</span>
+              </div>
+            </div>
+
+            <div class="project-copy">
+              <div class="project-meta"><span>01</span><i>·</i><span>LIVE CLIENT WEBSITE</span><i>·</i><span>EVENTS &amp; BOOKING</span><i>·</i><span>INDIA</span></div>
+              <h2 class="project-title">EzeEvent</h2>
+              <p class="project-desc">
+                Complete event management &amp; booking website live at <strong>ezeevent.in</strong>.
+                Built mobile-first with clear service packages, SEO metadata, and 1-tap WhatsApp leads.
+              </p>
+              <div class="project-actions">
+                <button type="button" class="editorial-link" data-open-case="ezeevent"><span>READ THE CASE STUDY</span><span>→</span></button>
+                <a href="https://ezeevent.in" target="_blank" rel="noopener noreferrer" class="live-pill-link" data-project-link><span>Visit Live Site</span><span>↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02: AP PHOTOGRAPHY -->
+          <article class="project-row is-reversed reveal" data-category="photo-wedding">
+            <div class="device-canvas theme-sage" role="button" tabindex="0" data-open-case="ap-photography" data-cursor="OPEN">
+              <div class="canvas-arc" aria-hidden="true"></div>
+              <div class="tri-showcase">
+                <div class="tri-phone parallax-layer" data-parallax="-14">
+                  <div class="tri-phone-top"></div>
+                  <div class="tri-phone-body">
+                    <span class="tp-logo">AP<b>Photo</b></span>
+                    <h5>Editorial Galleries</h5>
+                    <p>Portraits, events &amp; curated studio sessions.</p>
+                    <span class="tp-pill sage">Book a Shoot</span>
+                    <div class="tp-card"><strong>Fast Gallery</strong><span>Mobile Optimized</span></div>
+                  </div>
+                </div>
+                <div class="tri-sheet parallax-layer" data-parallax="12">
+                  <div class="ts-bar sage-bar"><span>PHOTOGRAPHY PORTFOLIO</span></div>
+                  <div class="ts-feature"><strong>Curated Visual Grid</strong><p>Crisp framing built to highlight every photograph.</p></div>
+                  <div class="ts-feature"><strong>Direct Shoot Booking</strong><p>Instant enquiry path for Instagram visitors.</p></div>
+                  <div class="ts-footer">ap-photography.pages.dev</div>
+                </div>
+                <div class="tri-monitor parallax-layer" data-parallax="-6">
+                  <div class="monitor-bezel">
+                    <div class="monitor-screen sage-screen">
+                      <div class="ms-nav"><span>AP<b>Photography</b></span><i>Portfolio · Packages · Contact</i></div>
+                      <div class="ms-hero">
+                        <span class="ms-kicker">LIVE PHOTOGRAPHY PORTFOLIO DEMO</span>
+                        <h4>Timeless Photography &amp; Studio Storytelling</h4>
+                        <p>Visual-first studio showcase with clean gallery navigation, shoot packages, and fast mobile loading.</p>
+                        <div class="ms-btns"><span class="ms-b1 sage-btn">View Galleries</span><span class="ms-b2">Book Shoot</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="monitor-stand" aria-hidden="true"><span></span></div>
+                </div>
+              </div>
+              <div class="canvas-footer">
+                <span class="capture-label"><span class="live-indicator"></span> AP-PHOTOGRAPHY.PAGES.DEV · LIVE DEMO</span>
+                <span class="canvas-open-hint">Open Live Preview ↗</span>
+              </div>
+            </div>
+
+            <div class="project-copy">
+              <div class="project-meta"><span>02</span><i>·</i><span>PHOTOGRAPHY STUDIO</span><i>·</i><span>LIVE DEMO</span><i>·</i><span>CLOUDFLARE PAGES</span></div>
+              <h2 class="project-title">AP Photography</h2>
+              <p class="project-desc">
+                Visual-first photography portfolio deployed live on Cloudflare Pages — designed to
+                present curated galleries smoothly on mobile phones and turn Instagram clicks into
+                shoot bookings.
+              </p>
+              <div class="project-actions">
+                <button type="button" class="editorial-link" data-open-case="ap-photography"><span>OPEN LIVE PREVIEW</span><span>→</span></button>
+                <a href="https://b558ffbd.ap-photography.pages.dev/" target="_blank" rel="noopener noreferrer" class="live-pill-link"><span>Visit Live Demo</span><span>↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="week-band">
+      <div class="week-arc" aria-hidden="true"></div>
+      <div class="container week-grid">
+        <div class="week-title-col reveal">
+          <h2>Want to be our next <em class="italic-copper">Live Launch?</em></h2>
+        </div>
+        <div class="week-copy-col reveal">
+          <p class="week-lead">
+            Let’s design, animate, and launch your business website on your own .in or .com domain —
+            complete with Google SEO and direct WhatsApp enquiries.
+          </p>
+          <a href="#" class="btn btn-ivory btn-lg magnetic" data-whatsapp-link data-whatsapp-message="Namaste Sagar Web Studio, I saw your live websites on sagarwebstudio.in and want to build my website with you.">
+            <span>START YOUR PROJECT</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col-brand">
+        <a href="index.html" class="footer-logo-wrap" data-page-link>
+          <img src="logo.svg" alt="Sagar Web Studio logo" class="footer-logo-img" width="34" height="34" />
+          <span class="footer-logo">Sagar <em>Web Studio</em></span>
+        </a>
+        <span class="footer-role" data-bind="tagline">Web Design, Development &amp; SEO • India</span>
+      </div>
+      <div class="footer-col">
+        <a href="index.html" data-page-link>Home</a>
+        <a href="work.html">Work &amp; Live Demos</a>
+        <a href="seo.html" data-page-link>SEO &amp; Speed Lab</a>
+        <a href="card.html" data-page-link>Business Card</a>
+      </div>
+      <div class="footer-col">
+        <a href="#" data-whatsapp-link>WhatsApp (<span data-bind="phoneDisplay">+91 78489 98149</span>)</a>
+        <a href="mailto:sagarwebstudio02@gmail.com" data-email-link data-bind="email">sagarwebstudio02@gmail.com</a>
+        <a href="https://www.instagram.com/sagar_webstudio/" target="_blank" rel="noopener noreferrer" data-instagram-link>Instagram (<span data-bind="instagramDisplay">@sagar_webstudio</span>)</a>
+        <a href="https://ezeevent.in" target="_blank" rel="noopener noreferrer" data-project-link>Live Work: ezeevent.in ↗</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear">2026</span> Sagar Web Studio (<span data-bind="domain">sagarwebstudio.in</span>) · Built in India</span>
+      <span class="footer-legal-links">
+        <a href="terms.html" data-page-link>Terms of Service</a>
+        <a href="privacy.html" data-page-link>Privacy Policy</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="caseStudyModal" hidden aria-hidden="true">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="csTitle">
+      <div class="modal-topbar">
+        <span class="modal-crumb" id="csCrumb">LIVE PROJECT</span>
+        <button type="button" class="modal-close" id="closeCaseModal" aria-label="Close case study"><span>Close</span><span>✕</span></button>
+      </div>
+      <div class="modal-body" id="caseModalBody"></div>
+    </div>
+  </div>
+
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
