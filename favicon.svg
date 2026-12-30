@@ -1,17 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="swsBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1B1714"/>
-      <stop offset="100%" stop-color="#110E0C"/>
+    <linearGradient id="fObs" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A121C"/>
+      <stop offset="50%" stop-color="#17090B"/>
+      <stop offset="100%" stop-color="#0B0809"/>
     </linearGradient>
-    <linearGradient id="swsAccent" x1="14" y1="14" x2="52" y2="52" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#E5744A"/>
-      <stop offset="100%" stop-color="#D8B278"/>
+    <linearGradient id="fGold" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCEBB6"/>
+      <stop offset="40%" stop-color="#D7A449"/>
+      <stop offset="70%" stop-color="#FFF3C8"/>
+      <stop offset="100%" stop-color="#C89238"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#swsBg)"/>
-  <rect x="4.5" y="4.5" width="55" height="55" rx="12" stroke="url(#swsAccent)" stroke-opacity="0.45" stroke-width="1.4"/>
-  <path d="M40.5 20.5C38.7 17.7 35.1 16 30.8 16C24.5 16 20 19.3 20 24.1C20 28.9 23.6 31.1 30.2 32.3C36 33.4 38.4 34.7 38.4 37.6C38.4 40.7 35.4 42.7 30.9 42.7C26.7 42.7 23.8 40.9 22.3 38.1" stroke="#FAF7F2" stroke-width="4.6" stroke-linecap="round"/>
-  <path d="M20 49.5H36.5" stroke="url(#swsAccent)" stroke-width="2.8" stroke-linecap="round"/>
-  <circle cx="44" cy="49.5" r="2.8" fill="#E5744A"/>
+  <rect width="64" height="64" rx="16" fill="url(#fObs)"/>
+  <rect x="5" y="5" width="54" height="54" rx="12" stroke="url(#fGold)" stroke-width="2.2"/>
+  <path d="M41 20.5C39.1 17.6 35.3 15.8 30.8 15.8C24.3 15.8 19.6 19.2 19.6 24.2C19.6 29.2 23.4 31.4 30.2 32.6C36.2 33.7 38.7 35 38.7 38C38.7 41.2 35.6 43.2 30.9 43.2C26.5 43.2 23.5 41.4 22 38.4" stroke="url(#fGold)" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M19.8 50H36.8" stroke="url(#fGold)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="44.4" cy="50" r="3" fill="url(#fGold)"/>
 </svg>

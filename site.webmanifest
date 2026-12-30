@@ -1,0 +1,22 @@
+{
+  "name": "Sagar Web Studio",
+  "short_name": "Sagar Studio",
+  "description": "Custom Web Design, Interactive Motion & Google SEO Agency in India (sagarwebstudio.in).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B090C",
+  "theme_color": "#0B090C",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
