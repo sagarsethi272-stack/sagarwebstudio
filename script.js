@@ -446,11 +446,19 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -36px 0px" }
+      { threshold: 0.02, rootMargin: "0px 0px -10px 0px" }
     );
     revealEls.forEach(function (el) {
       obs.observe(el);
     });
+    // Guarantee any tall element already in viewport reveals on mobile immediately
+    setTimeout(function () {
+      const vh = window.innerHeight;
+      revealEls.forEach(function (el) {
+        const r = el.getBoundingClientRect();
+        if (r.top < vh * 0.96) el.classList.add("is-visible");
+      });
+    }, 350);
   } else {
     revealEls.forEach(function (el) {
       el.classList.add("is-visible");
@@ -1634,6 +1642,52 @@
         u.classList.remove("is-focused");
       });
     });
+
+    // Touch / Mobile Auto-Spotlight 3D Door Showcase Wave (so phones see 3D door motion without mouse hover!)
+    if (!finePointer && !reducedMotion && "IntersectionObserver" in window) {
+      let mobDoorIdx = 0;
+      let mobDoorTimer = null;
+      let mobDoorUserPaused = false;
+
+      function highlightMobDoor(idx) {
+        const unit = doorUnits[idx % doorUnits.length];
+        if (!unit) return;
+        doorsStage.classList.add("has-focus");
+        doorUnits.forEach(function (u) {
+          u.classList.toggle("is-focused", u === unit);
+        });
+        updateDoorPeek(unit.getAttribute("data-door"));
+      }
+
+      doorUnits.forEach(function (u) {
+        u.addEventListener("touchstart", function () {
+          mobDoorUserPaused = true;
+          if (mobDoorTimer) clearInterval(mobDoorTimer);
+        }, { passive: true });
+      });
+
+      const doorObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting && !mobDoorUserPaused) {
+              highlightMobDoor(mobDoorIdx);
+              if (!mobDoorTimer) {
+                mobDoorTimer = setInterval(function () {
+                  if (mobDoorUserPaused || (doorPortal && !doorPortal.hidden)) return;
+                  mobDoorIdx = (mobDoorIdx + 1) % doorUnits.length;
+                  highlightMobDoor(mobDoorIdx);
+                }, 2600);
+              }
+            } else if (!entry.isIntersecting && mobDoorTimer) {
+              clearInterval(mobDoorTimer);
+              mobDoorTimer = null;
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+      doorObs.observe(doorsStage);
+    }
   }
 
   if (peekEnterBtn) {
@@ -1693,5 +1747,27 @@
       { passive: true }
     );
     updateDeckStack();
+  }
+
+  // Smooth scroll-in motion for stacked work cards on mobile
+  if (deckCards.length && "IntersectionObserver" in window && !reducedMotion) {
+    const mobDeckObs = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-mob-visible");
+            mobDeckObs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+    deckCards.forEach(function (c) {
+      mobDeckObs.observe(c);
+    });
+  } else {
+    deckCards.forEach(function (c) {
+      c.classList.add("is-mob-visible");
+    });
   }
 })();

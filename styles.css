@@ -4219,27 +4219,62 @@ body {
 
 /* Instant Obsidian Dark Studio Theme Morph (body.theme-dark) */
 body.theme-dark {
-  background-color: #0b090a;
-  color: #f6f1e9;
+  --cream: #0b090c;
+  --cream-deep: #120e14;
+  --surface: #17131a;
+  --ink: #f7f2ea;
+  --ink-muted: #c9bfb3;
+  --ink-soft: #968c82;
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(255, 255, 255, 0.24);
+  background-color: #0b090c;
+  color: #f7f2ea;
 }
 
-body.theme-dark .site-header {
-  background: rgba(11, 9, 10, 0.78);
-  border-bottom-color: rgba(255, 255, 255, 0.08);
+body.theme-dark .hero {
+  background:
+    radial-gradient(ellipse 68% 48% at 15% 4%, rgba(114, 24, 36, 0.34) 0%, transparent 64%),
+    radial-gradient(ellipse 56% 44% at 88% 10%, rgba(200, 90, 50, 0.18) 0%, transparent 62%),
+    #0b090c;
+}
+
+body.theme-dark .site-header,
+body.theme-dark .site-header.is-scrolled {
+  background: rgba(11, 9, 12, 0.88);
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.42);
 }
 
 body.theme-dark .brand-wordmark,
 body.theme-dark .main-nav a.is-current,
 body.theme-dark .hero-title,
-body.theme-dark .metric strong {
-  color: #f6f1e9;
+body.theme-dark .metric strong,
+body.theme-dark .editorial-head h2,
+body.theme-dark .price-card h3,
+body.theme-dark .price-val,
+body.theme-dark .transparency-head h3,
+body.theme-dark .contact-left h2,
+body.theme-dark .enquiry-card h3,
+body.theme-dark .direct-row strong {
+  color: #f7f2ea;
+}
+
+body.theme-dark .hero-lead strong,
+body.theme-dark .plan-tag {
+  color: #fcebb6;
 }
 
 body.theme-dark .brand-sub,
 body.theme-dark .main-nav a,
 body.theme-dark .hero-lead,
-body.theme-dark .metric span {
-  color: rgba(246, 241, 233, 0.68);
+body.theme-dark .metric span,
+body.theme-dark .head-sub,
+body.theme-dark .plan-desc,
+body.theme-dark .plan-list li,
+body.theme-dark .transparency-list li,
+body.theme-dark .contact-intro,
+body.theme-dark .form-sub {
+  color: rgba(247, 242, 234, 0.74);
 }
 
 body.theme-dark .main-nav a:hover {
@@ -4248,52 +4283,136 @@ body.theme-dark .main-nav a:hover {
 
 body.theme-dark .theme-switch-btn {
   background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(228, 191, 114, 0.38);
+  border-color: rgba(228, 191, 114, 0.44);
   color: #fcebb6;
+}
+
+body.theme-dark .menu-toggle {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+body.theme-dark .menu-toggle span {
+  background: #f7f2ea;
 }
 
 body.theme-dark .availability-pill {
   background: rgba(255, 255, 255, 0.07);
-  border-color: rgba(255, 255, 255, 0.14);
-  color: #f6f1e9;
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #f7f2ea;
 }
 
 body.theme-dark .hero-role-pill {
   background: rgba(255, 255, 255, 0.96);
   border-color: rgba(255, 255, 255, 0.96);
   color: #140f0d;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
 }
 
-body.theme-dark .hero .btn-dark,
-body.theme-dark .site-header .btn-dark {
-  background: #f6f1e9;
+body.theme-dark .btn-dark {
+  background: #f7f2ea;
   color: #140f0d;
-  border-color: #f6f1e9;
+  border-color: #f7f2ea;
 }
 
-body.theme-dark .hero .btn-ghost {
+body.theme-dark .btn-dark:hover {
+  background: #fcebb6;
+  border-color: #fcebb6;
+}
+
+body.theme-dark .btn-ghost,
+body.theme-dark .btn-outline {
   background: rgba(255, 255, 255, 0.06);
-  color: #f6f1e9;
-  border-color: rgba(255, 255, 255, 0.22);
+  color: #f7f2ea;
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+body.theme-dark .btn-ghost:hover,
+body.theme-dark .btn-outline:hover {
+  background: #f7f2ea;
+  color: #140f0d;
 }
 
 body.theme-dark .hero-metrics {
+  border-top-color: rgba(255, 255, 255, 0.14);
+}
+
+body.theme-dark .float-chip,
+body.theme-dark .price-card:not(.is-flagship),
+body.theme-dark .transparency-box,
+body.theme-dark .enquiry-card,
+body.theme-dark .direct-row,
+body.theme-dark .compare-pill {
+  background: #17131a;
+  border-color: rgba(255, 255, 255, 0.12);
+  color: #f7f2ea;
+}
+
+body.theme-dark .compare-pill.is-active {
+  background: #f7f2ea;
+  color: #140f0d;
+  border-color: #f7f2ea;
+}
+
+body.theme-dark .price-card.is-popular {
+  border-color: var(--copper-bright);
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.45);
+}
+
+body.theme-dark .field input,
+body.theme-dark .field select,
+body.theme-dark .field textarea {
+  background: #100d13;
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #f7f2ea;
+}
+
+body.theme-dark .field label {
+  color: #e6dcd0;
+}
+
+body.theme-dark .est-chip {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #f7f2ea;
+}
+
+body.theme-dark .est-chip.is-selected {
+  background: #f7f2ea;
+  color: #140f0d;
+  border-color: #f7f2ea;
+}
+
+body.theme-dark .mobile-sticky-bar {
+  background: rgba(14, 11, 16, 0.94);
   border-top-color: rgba(255, 255, 255, 0.12);
 }
 
-body.theme-dark .menu-toggle span {
-  background: #f6f1e9;
+body.theme-dark .sticky-work {
+  background: rgba(255, 255, 255, 0.08);
+  color: #f7f2ea;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+body.theme-dark .sticky-wa {
+  background: #f7f2ea;
+  color: #140f0d;
 }
 
 body.theme-dark .mobile-nav {
-  background: #120e10;
-  border-bottom-color: rgba(255, 255, 255, 0.1);
+  background: #120e14;
+  border-bottom-color: rgba(255, 255, 255, 0.12);
 }
 
 body.theme-dark .mobile-nav a {
-  color: #f6f1e9;
+  color: #f7f2ea;
   border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+body.theme-dark .marquee-row:not(.row-dark) {
+  background: #151118;
+  color: #e6dcd0;
+  border-color: rgba(255, 255, 255, 0.1);
 }
 
 /* ============================================================
@@ -5288,6 +5407,10 @@ body.theme-dark .mobile-nav a {
     display: none;
   }
 
+  .theme-switch-btn {
+    padding: 0.48rem 0.66rem;
+  }
+
   .deck-card,
   .deck-card-2,
   .deck-card-3,
@@ -5298,6 +5421,33 @@ body.theme-dark .mobile-nav a {
     filter: none !important;
   }
 
+  /* Smooth scroll-in motion for stacked cards on mobile */
+  .deck-card {
+    opacity: 0;
+    translate: 0 26px;
+    transition: opacity 0.65s var(--ease-silk), translate 0.65s var(--ease-silk);
+  }
+
+  .deck-card.is-mob-visible {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  .doors-stage.has-focus .door-unit:not(.is-focused) {
+    opacity: 0.58;
+    filter: brightness(0.8);
+    transform: scale(0.98);
+  }
+
+  .door-unit.is-focused .door-leaf {
+    transform: rotateY(-24deg);
+  }
+
+  .door-unit.is-focused .door-hover-pill {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
   .finale-beam {
     right: 1rem;
     opacity: 0.45;
@@ -5305,6 +5455,15 @@ body.theme-dark .mobile-nav a {
 }
 
 @media (max-width: 540px) {
+  .hero {
+    padding-top: 2rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.05rem, 9.2vw, 2.7rem);
+    line-height: 1.12;
+  }
+
   .doors-stage {
     gap: 1rem;
   }
@@ -5327,8 +5486,9 @@ body.theme-dark .mobile-nav a {
   }
 
   .hero-role-pill {
-    font-size: 0.84em;
+    font-size: 0.82em;
     border-radius: 13px;
+    max-width: 100%;
   }
 
   .deck-visual .tri-showcase {
