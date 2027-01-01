@@ -78,7 +78,10 @@
         "description": "Professional website design, interactive web development, e-commerce, and Google SEO agency in India founded by Sagar Sethi.",
         "founder": {
           "@type": "Person",
-          "name": "Sagar Sethi"
+          "name": "Sagar Sethi",
+          "jobTitle": "Founder & Web Developer",
+          "image": "https://sagarwebstudio.in/sagar-founder.jpg",
+          "url": "https://sagarwebstudio.in/"
         },
         "email": "sagarwebstudio02@gmail.com",
         "telephone": "+91-78489-98149",
@@ -371,10 +374,12 @@
           </div>
         </div>
 
-        <!-- 3D Tilting Interactive Stage with Auto-Scrolling Live Website Reel -->
-        <div class="hero-visual reveal-hero" style="--d: 0.34s" id="heroStage">
-          <div class="stage-card-3d" id="heroTilt">
-            <div class="float-chip chip-seo">
+        <!-- 3D Tilting Animated Founder Portrait Stage -->
+        <div class="hero-visual reveal-hero" style="--d: 0.3s" id="heroStage">
+          <div class="stage-card-3d founder-stage-3d" id="heroTilt">
+            <div class="founder-aura" aria-hidden="true"></div>
+
+            <div class="float-chip chip-seo chip-float-a">
               <span class="chip-dot green"></span>
               <div>
                 <strong>Google &amp; Local SEO</strong>
@@ -382,79 +387,42 @@
               </div>
             </div>
 
-            <div class="hero-browser" data-cursor="VIEW">
-              <div class="hero-browser-bar">
-                <div class="win-dots" aria-hidden="true">
-                  <span></span><span></span><span></span>
-                </div>
-                <div class="win-url">
-                  <span class="live-indicator"></span>
-                  ezeevent.in
-                </div>
-                <span class="win-badge">LIVE</span>
+            <div class="founder-portrait-card" data-cursor="SAGAR">
+              <div class="founder-photo-wrap">
+                <img
+                  src="sagar-founder.jpg"
+                  alt="Sagar Sethi — Founder of Sagar Web Studio"
+                  class="founder-photo"
+                  width="840"
+                  height="1050"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+                <div class="founder-sheen" aria-hidden="true"></div>
+                <div class="founder-vignette" aria-hidden="true"></div>
               </div>
 
-              <div class="hero-browser-viewport">
-                <div class="auto-scroll-reel">
-                  <div class="mini-ee-nav">
-                    <strong>ezeevent<span>.in</span></strong>
-                    <div class="mini-ee-links">
-                      <span>Weddings</span>
-                      <span>Corporate</span>
-                      <span>Packages</span>
-                    </div>
-                    <span class="mini-ee-cta">Book Now</span>
-                  </div>
-                  <div class="mini-ee-hero">
-                    <span class="mini-ee-tag">LIVE CLIENT PLATFORM · INDIA</span>
-                    <h3>Memorable Events, Planned Smoothly From Start to Finish.</h3>
-                    <p>Verified wedding, corporate, and family celebration packages with instant WhatsApp booking.</p>
-                    <div class="mini-ee-btns">
-                      <span class="b1">Get Event Quote →</span>
-                      <span class="b2">Explore Packages</span>
-                    </div>
-                  </div>
-                  <div class="mini-ee-grid">
-                    <div class="mini-ee-box">
-                      <strong>Weddings</strong>
-                      <span>Stage &amp; Decor</span>
-                    </div>
-                    <div class="mini-ee-box">
-                      <strong>Corporate</strong>
-                      <span>Meets &amp; Launches</span>
-                    </div>
-                    <div class="mini-ee-box">
-                      <strong>Celebrations</strong>
-                      <span>Private Parties</span>
-                    </div>
-                  </div>
-                  <div class="mini-ee-strip">
-                    <span>✓ Mobile-First · Google SEO Ready</span>
-                    <b>ezeevent.in ↗</b>
-                  </div>
+              <div class="founder-plate">
+                <div class="founder-plate-id">
+                  <span class="founder-role-kicker">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    FOUNDER · INDIA
+                  </span>
+                  <strong>Sagar Sethi</strong>
+                  <small>Sagar Web Studio · Web Design &amp; SEO</small>
                 </div>
+                <a href="card.html" class="founder-card-pill" data-page-link>
+                  <span>My Card</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
               </div>
             </div>
 
-            <div class="hero-phone" aria-hidden="true">
-              <div class="phone-notch"></div>
-              <div class="phone-screen">
-                <span class="phone-brand">ezeevent<span>.in</span></span>
-                <h4>Book Your Event in 1 Tap</h4>
-                <p>Built for Indian 4G/5G phones.</p>
-                <span class="phone-wa-btn">WhatsApp Quote</span>
-                <div class="phone-mini-row">
-                  <span>✓ Fast Load</span>
-                  <span>✓ SEO Live</span>
-                </div>
-              </div>
-            </div>
-
-            <button type="button" class="float-chip chip-lead" data-open-case="ezeevent" data-cursor="OPEN">
+            <button type="button" class="float-chip chip-lead chip-float-b" data-open-case="ezeevent" data-cursor="OPEN">
               <span class="chip-icon-wa" aria-hidden="true">↗</span>
               <div>
-                <strong>Inspect Case Study</strong>
-                <small>See ezeevent.in Live</small>
+                <strong>Live Work: ezeevent.in</strong>
+                <small>Inspect Case Study</small>
               </div>
             </button>
           </div>
