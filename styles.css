@@ -6065,3 +6065,360 @@ body.theme-dark .founder-portrait-card {
     flex-direction: column;
   }
 }
+
+
+/* ============================================================
+   MOBILE VISUAL-FIRST POLISH & 60FPS GPU DOOR PERFORMANCE
+   ============================================================ */
+
+/* GPU-accelerated crisp hinge on every screen size */
+.door-leaf {
+  will-change: transform;
+  transform: translate3d(0, 0, 0) rotateY(0deg);
+}
+
+.door-unit.is-opening .door-leaf {
+  transform: translate3d(0, 0, 0) rotateY(-108deg);
+}
+
+@media (max-width: 960px) {
+  /* 1. VISUAL-FIRST HERO ON PHONES: Show Founder Portrait + Headline together immediately! */
+  .hero-grid {
+    gap: 1.8rem;
+    padding-bottom: 2.8rem;
+  }
+
+  .hero-visual {
+    order: -1;
+  }
+
+  .founder-stage-3d {
+    padding: 0.25rem 0 0.6rem;
+  }
+
+  .founder-portrait-card {
+    width: min(295px, 82vw);
+    aspect-ratio: 4 / 4.45;
+    border-radius: 24px;
+    box-shadow: 0 22px 46px rgba(15, 10, 12, 0.28);
+  }
+
+  .hero-copy {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-lead {
+    max-width: 34ch;
+    font-size: 0.94rem;
+    line-height: 1.58;
+  }
+
+  .hero-cta {
+    width: 100%;
+    max-width: 380px;
+    justify-content: center;
+  }
+
+  .hero-metrics {
+    width: 100%;
+    max-width: 380px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
+    text-align: center;
+    padding-top: 1.2rem;
+  }
+
+  .metric strong {
+    font-size: 1.2rem;
+  }
+
+  .metric span {
+    font-size: 0.68rem;
+    line-height: 1.25;
+  }
+
+  .hero-trust-strip {
+    justify-content: center;
+    gap: 0.45rem 0.75rem;
+  }
+
+  /* 2. KILL MOBILE GPU LAG: remove heavy blur/filter passes on phones */
+  .hero-orb,
+  .seo-glow-bg,
+  .founder-aura {
+    filter: none !important;
+    animation: none !important;
+    opacity: 0.35;
+  }
+
+  .founder-sheen {
+    animation-duration: 9s;
+  }
+
+  .door-peek-card,
+  .founder-plate,
+  .portal-back-btn {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .door-peek-card {
+    background: rgba(20, 16, 24, 0.96);
+  }
+
+  .founder-plate {
+    background: rgba(14, 10, 13, 0.88);
+  }
+
+  .portal-back-btn {
+    background: rgba(16, 13, 19, 0.95);
+  }
+
+  /* Pure GPU transform + opacity for silky 60fps 4-Door swings on all Android & iOS phones */
+  .doors-section {
+    padding: 3.6rem 0;
+  }
+
+  .doors-head {
+    margin-bottom: 2rem;
+  }
+
+  .doors-head h2 {
+    font-size: clamp(1.85rem, 7.6vw, 2.5rem);
+  }
+
+  .doors-stage {
+    gap: 1.15rem 0.9rem;
+    margin-bottom: 1.8rem;
+    perspective: 900px;
+  }
+
+  .doors-stage.has-focus .door-unit:not(.is-focused) {
+    filter: none !important;
+    transform: none !important;
+    opacity: 0.65;
+  }
+
+  .door-unit {
+    contain: layout style;
+    transition: opacity 0.25s ease;
+  }
+
+  .door-unit.is-focused {
+    transform: none;
+  }
+
+  .door-arch {
+    max-width: 158px;
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.48);
+  }
+
+  .door-leaf {
+    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: inset -4px 0 12px rgba(0, 0, 0, 0.32);
+  }
+
+  .door-unit.is-focused .door-leaf {
+    transform: translate3d(0, 0, 0) rotateY(-20deg);
+  }
+
+  .door-unit.is-opening .door-leaf {
+    transform: translate3d(0, 0, 0) rotateY(-104deg);
+  }
+
+  .door-spotlight {
+    display: none;
+  }
+
+  .door-hover-pill {
+    opacity: 1;
+    transform: translate(-50%, 0);
+    font-size: 0.56rem;
+    padding: 0.2rem 0.5rem;
+    bottom: 9%;
+  }
+
+  .door-caption strong {
+    font-size: 0.82rem;
+  }
+
+  .door-caption span {
+    font-size: 0.68rem;
+  }
+
+  /* 3. VISUAL-FIRST STACKED WORK CARDS ON PHONES (Visual on TOP, concise copy below!) */
+  .deck-card-inner {
+    padding: 1.15rem;
+    border-radius: 22px;
+    gap: 1.25rem;
+  }
+
+  .deck-visual,
+  .deck-card-foil-preview {
+    order: -1;
+  }
+
+  .deck-visual.device-canvas {
+    min-height: 220px;
+    padding: 1rem 0.9rem 0.85rem;
+    border-radius: 18px;
+  }
+
+  .deck-visual .tri-showcase {
+    min-height: 180px;
+    margin-bottom: 0.8rem;
+  }
+
+  .deck-card-foil-preview {
+    padding: 1.1rem;
+    border-radius: 18px;
+  }
+
+  .deck-copy h3 {
+    font-size: 1.55rem;
+  }
+
+  .deck-desc {
+    font-size: 0.88rem;
+    margin-bottom: 0.95rem;
+  }
+
+  /* 4. COMPACT VISUAL TIMELINE ON PHONES (Visual Stage + Tappable 2x2 Phase Grid — NO plain text wall!) */
+  .sticky-story-grid {
+    gap: 1.5rem;
+  }
+
+  .story-stage-frame {
+    min-height: 250px;
+    padding: 1.15rem;
+  }
+
+  .story-steps-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .story-step {
+    padding: 1rem 0.95rem;
+    border-radius: 16px;
+    margin: 0;
+  }
+
+  .story-step-num {
+    font-size: 0.72rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .story-step h3 {
+    font-size: 0.92rem;
+    line-height: 1.25;
+    margin-bottom: 0.35rem;
+  }
+
+  .story-step p {
+    font-size: 0.76rem;
+    line-height: 1.45;
+  }
+
+  /* 5. CRISP BEFORE / AFTER SLIDER ON PHONES */
+  .compare-shell {
+    height: 455px;
+    border-radius: 20px;
+  }
+
+  .compare-layer {
+    padding: 1.25rem 1.05rem;
+  }
+
+  .compare-body h3 {
+    font-size: 1.28rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .compare-body p {
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+
+  .compare-list {
+    gap: 0.45rem;
+  }
+
+  .compare-list li {
+    padding: 0.52rem 0.72rem;
+    font-size: 0.76rem;
+  }
+
+  /* 6. CRISP VISUAL CARD TEASER, PRICING & FINALE ON PHONES */
+  .card-teaser-grid {
+    gap: 1.6rem;
+  }
+
+  .mini-exec-card {
+    padding: 1.1rem 1.25rem 0.95rem;
+    border-radius: 18px;
+  }
+
+  .mec-crest {
+    width: 44px;
+    height: 32px;
+  }
+
+  .mec-mid strong {
+    font-size: 1.08rem;
+  }
+
+  .mec-tag {
+    font-size: 0.68rem;
+  }
+
+  .finale-section {
+    padding: 4rem 0;
+  }
+
+  .finale-inner h2 {
+    font-size: clamp(2.05rem, 8.6vw, 3rem);
+  }
+
+  .finale-ctas .btn {
+    width: 100%;
+  }
+
+  /* Crisp Mobile Door Portal Drawer */
+  .door-portal {
+    transform: translate3d(0, 18px, 0);
+    transition: opacity 0.28s ease, transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .door-portal.is-open {
+    transform: translate3d(0, 0, 0);
+  }
+
+  .portal-scroll {
+    padding: 2.2rem 0 6rem;
+  }
+
+  .portal-card {
+    padding: 1.25rem;
+    border-radius: 20px;
+    gap: 1.15rem;
+  }
+}
+
+@media (max-width: 460px) {
+  .story-steps-col {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-title {
+    font-size: clamp(1.88rem, 8.5vw, 2.35rem);
+  }
+
+  .founder-portrait-card {
+    width: min(268px, 80vw);
+  }
+}

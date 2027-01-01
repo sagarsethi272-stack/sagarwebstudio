@@ -170,7 +170,7 @@
     resizeCanvas();
     window.addEventListener("resize", resizeCanvas);
 
-    const count = Math.min(44, Math.max(20, Math.floor(window.innerWidth / 34)));
+    const count = window.innerWidth <= 768 ? 14 : Math.min(40, Math.max(20, Math.floor(window.innerWidth / 34)));
     const nodes = [];
     for (let i = 0; i < count; i++) {
       nodes.push({
@@ -192,7 +192,25 @@
       mouse.y = -999;
     });
 
+    // Pause canvas loop automatically when scrolled offscreen to keep mobile 60fps smooth
+    let canvasVisible = true;
+    let canvasRaf = 0;
+    if ("IntersectionObserver" in window) {
+      const cObs = new IntersectionObserver(
+        function (entries) {
+          canvasVisible = entries[0].isIntersecting;
+          if (canvasVisible && !canvasRaf) {
+            canvasRaf = requestAnimationFrame(animateCanvas);
+          }
+        },
+        { threshold: 0.01 }
+      );
+      cObs.observe(ambientCanvas.parentElement);
+    }
+
     function animateCanvas() {
+      canvasRaf = 0;
+      if (!canvasVisible || document.hidden) return;
       ctx.clearRect(0, 0, cw, ch);
       const dotColor = isDarkCanvas ? "rgba(196, 181, 253, 0.55)" : "rgba(200, 90, 50, 0.36)";
       const lineRgb = isDarkCanvas ? "168, 127, 251" : "200, 90, 50";
@@ -234,9 +252,9 @@
           ctx.stroke();
         }
       }
-      requestAnimationFrame(animateCanvas);
+      canvasRaf = requestAnimationFrame(animateCanvas);
     }
-    requestAnimationFrame(animateCanvas);
+    canvasRaf = requestAnimationFrame(animateCanvas);
   }
 
   // ============================================================
@@ -1573,12 +1591,23 @@
     if (!doorPortal || !DOORS_DATA[key]) return;
     renderPortalContent(key);
     activeDoorEl = triggerUnit || document.querySelector('.door-unit[data-door="' + key + '"]');
+    const isMobile = window.innerWidth <= 900;
 
-    if (activeDoorEl) activeDoorEl.classList.add("is-opening");
-    const delay = reducedMotion ? 0 : 280;
+    if (activeDoorEl) {
+      activeDoorEl.classList.add("is-opening");
+      updateDoorPeek(key);
+    }
 
-    setTimeout(function () {
-      if (doorsSection && !reducedMotion) doorsSection.classList.add("is-zooming");
+    // On phones: skip heavy full-section scale(1.9) zoom for silky 60fps GPU door swing + portal fade
+    if (reducedMotion) {
+      doorPortal.hidden = false;
+      doorPortal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+      doorPortal.classList.add("is-open");
+      return;
+    }
+
+    if (isMobile) {
       setTimeout(function () {
         doorPortal.hidden = false;
         doorPortal.setAttribute("aria-hidden", "false");
@@ -1588,8 +1617,23 @@
         requestAnimationFrame(function () {
           doorPortal.classList.add("is-open");
         });
-      }, reducedMotion ? 0 : 220);
-    }, delay);
+      }, 280);
+      return;
+    }
+
+    setTimeout(function () {
+      if (doorsSection) doorsSection.classList.add("is-zooming");
+      setTimeout(function () {
+        doorPortal.hidden = false;
+        doorPortal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-open");
+        const scroller = doorPortal.querySelector(".portal-scroll");
+        if (scroller) scroller.scrollTop = 0;
+        requestAnimationFrame(function () {
+          doorPortal.classList.add("is-open");
+        });
+      }, 220);
+    }, 260);
   }
 
   function closeDoorPortal(skipScrollRestore) {
@@ -1643,48 +1687,22 @@
       });
     });
 
-    // Touch / Mobile Auto-Spotlight 3D Door Showcase Wave (so phones see 3D door motion without mouse hover!)
+    // Mobile: gently pre-open Door 02 once on scroll (zero background interval lag while scrolling!)
     if (!finePointer && !reducedMotion && "IntersectionObserver" in window) {
-      let mobDoorIdx = 0;
-      let mobDoorTimer = null;
-      let mobDoorUserPaused = false;
-
-      function highlightMobDoor(idx) {
-        const unit = doorUnits[idx % doorUnits.length];
-        if (!unit) return;
-        doorsStage.classList.add("has-focus");
-        doorUnits.forEach(function (u) {
-          u.classList.toggle("is-focused", u === unit);
-        });
-        updateDoorPeek(unit.getAttribute("data-door"));
-      }
-
-      doorUnits.forEach(function (u) {
-        u.addEventListener("touchstart", function () {
-          mobDoorUserPaused = true;
-          if (mobDoorTimer) clearInterval(mobDoorTimer);
-        }, { passive: true });
-      });
-
+      let mobPeekDone = false;
       const doorObs = new IntersectionObserver(
         function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting && !mobDoorUserPaused) {
-              highlightMobDoor(mobDoorIdx);
-              if (!mobDoorTimer) {
-                mobDoorTimer = setInterval(function () {
-                  if (mobDoorUserPaused || (doorPortal && !doorPortal.hidden)) return;
-                  mobDoorIdx = (mobDoorIdx + 1) % doorUnits.length;
-                  highlightMobDoor(mobDoorIdx);
-                }, 2600);
-              }
-            } else if (!entry.isIntersecting && mobDoorTimer) {
-              clearInterval(mobDoorTimer);
-              mobDoorTimer = null;
+          if (entries[0].isIntersecting && !mobPeekDone) {
+            mobPeekDone = true;
+            const featuredDoor = doorUnits[1] || doorUnits[0];
+            if (featuredDoor) {
+              featuredDoor.classList.add("is-focused");
+              updateDoorPeek(featuredDoor.getAttribute("data-door"));
             }
-          });
+            doorObs.disconnect();
+          }
         },
-        { threshold: 0.2 }
+        { threshold: 0.25 }
       );
       doorObs.observe(doorsStage);
     }
